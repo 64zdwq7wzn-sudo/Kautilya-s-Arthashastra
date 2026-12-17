@@ -1,9 +1,11 @@
 // End-to-end test of the built site in Chromium (Playwright). Run: node build/test/e2e.js
+// To test a deployed copy instead: SITE_URL=https://kautilya-treasury.vercel.app/ node build/test/e2e.js
+// (analytics requests are answered locally, so test runs are not counted as visits).
 // Every check is real: it drives the page and reads the DOM. Failures are collected and printed; exit code 1 if any.
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const ROOT = path.resolve(__dirname, '..', '..');
-const URL = 'file://' + path.join(ROOT, 'site/index.html');
+const URL = process.env.SITE_URL || 'file://' + path.join(ROOT, 'site/index.html');
 const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data.json'), 'utf8'));
 const mod = { exports: {} };
 vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'build/js/00-core.js'), 'utf8').split('// Shared UI helpers')[0], { module: mod });
@@ -20,6 +22,7 @@ const ROUTES = ['trail', 'chapters/5', 'chapters/6', 'chapters/7', 'chapters/8',
   const errors = [];
   const newPage = async (opts = {}) => {
     const ctx = await b.newContext(Object.assign({ viewport: { width: 1440, height: 900 } }, opts));
+    await ctx.route(/posthog\.com/, r => r.fulfill({ status: 200, contentType: 'application/javascript', body: '' }));
     const p = await ctx.newPage();
     p.on('pageerror', e => errors.push('pageerror ' + e.message));
     p.on('console', m => { if (m.type() === 'error') errors.push('console ' + m.text()); });

@@ -11,6 +11,7 @@ Every number on this page comes from an actual run, not an estimate. The latest 
 | Build reproducible | `python3 build/build.py` | `site/index.html` byte-identical to the committed file |
 | Engine | `node build/test/engine.test.js` | **46 scenarios, 14,505 checks passed** |
 | End to end | `node build/test/e2e.js` | **1,473 checks, 0 failed**, no console errors |
+| End to end, live site | `SITE_URL=https://kautilya-treasury.vercel.app/ node build/test/e2e.js` | **1,473 checks, 0 failed** against the production deployment. The served `index.html` is byte-identical to `site/index.html`. |
 | Accessibility | `node scripts/axe-audit.js` (axe-core 4.14, default rule set: WCAG 2.0/2.1 A and AA plus best practice), 11 routes × 2 themes × 2 widths | One finding left, a known false positive (see below) |
 | Social card and icons | `node scripts/render-assets.js` | Pixel-identical to the committed images |
 
@@ -30,7 +31,7 @@ Key results: with every control on, nothing slips. With Chapters V–VIII only, 
 
 ## End-to-end test (`build/test/e2e.js`)
 
-The test drives the built `site/index.html` in Chromium and reads the DOM.
+The test drives the built `site/index.html` in Chromium and reads the DOM. With `SITE_URL` set, it tests a deployed copy instead; analytics requests are answered locally, so test runs are not counted as visits.
 
 1. **Overflow and clipping.** It visits 23 routes (every view, every chapter, every procedure, two methods, a term and a verse) at 1440, 1280, 1024, 768, 390 and 360 px, in both themes at 360 px, with every verse slip opened. It fails on page-level horizontal overflow or on text clipped by its container. Elements meant to scroll and visually hidden text are excluded.
 2. **Navigation.** Every tab sets `aria-current` and the document title, and an unknown route falls back to the money trail.
