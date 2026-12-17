@@ -1,6 +1,6 @@
 # Notices and attribution
 
-This repository contains material from several sources, each under its own terms. No licence has yet been chosen for the project's own code and writing; until one is added, all rights in them are reserved by the project owner.
+This repository contains material from several sources, each under its own terms. The project's own code is under the MIT licence ([LICENSE](LICENSE)); its own writing, analysis and artwork are under CC BY 4.0 ([LICENSE-CONTENT.md](LICENSE-CONTENT.md)). Everything listed below keeps its own terms.
 
 ## Sanskrit text: SARIT e-text (CC BY-SA 3.0)
 

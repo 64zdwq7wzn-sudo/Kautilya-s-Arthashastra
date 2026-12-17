@@ -2,6 +2,7 @@
   "name": "kautilyas-treasury",
   "version": "2.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Kautilya's Treasury: an interactive reading of Arthaśāstra Book II, Chapters V–XII (treasury, audit and embezzlement).",
   "scripts": {
     "data": "python3 src/build_data.py",
