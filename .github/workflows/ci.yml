@@ -11,7 +11,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,3 +38,5 @@ jobs:
         run: node build/test/engine.test.js
       - name: End-to-end test (Playwright)
         run: node build/test/e2e.js
+      - name: Listen buttons (every term, five speech-engine behaviours)
+        run: node build/test/tts.test.js

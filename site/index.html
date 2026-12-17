@@ -1043,39 +1043,100 @@ footer a{color:var(--brand-gold-2)}
 
 // Pronunciation: the written guide is generated from the IAST at build time. Listening uses the browser's own
 // Hindi (or Sanskrit, where installed) voice reading the Devanagari: an approximation, labelled as such.
+// Speech engines are unreliable in known ways, so playback works around each one:
+//  - the voice list can be empty until 'voiceschanged' fires, so a click waits briefly for it;
+//  - Chrome drops speak() issued straight after cancel(), so a word that has not started is retried;
+//  - an online voice can fail, so the device's own voices are tried first and the next voice on failure;
+//  - some phones list no Hindi voice yet still speak lang 'hi-IN', so that is the last thing tried;
+//  - Chrome stops an utterance that is garbage-collected, so the current one is kept referenced.
 (function () {
   const { h } = KTU;
   const ok = typeof window.speechSynthesis !== 'undefined' && typeof window.SpeechSynthesisUtterance !== 'undefined';
   let voices = [];
   const load = () => { try { voices = speechSynthesis.getVoices() || []; } catch (e) { voices = []; } };
   if (ok) { load(); if (speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', load); }
-  const pick = () => voices.find(v => /^sa(-|_|$)/i.test(v.lang)) || voices.find(v => /^hi(-|_|$)/i.test(v.lang)) || voices.find(v => /^(mr|ne)(-|_|$)/i.test(v.lang)) || null;
+  const LANGS = [/^sa(-|_|$)/i, /^hi(-|_|$)/i, /^(mr|ne)(-|_|$)/i];
+  // Every usable voice, best first: Sanskrit, then Hindi, then Marathi/Nepali; the device's own voices before online ones.
+  const candidates = () => {
+    const out = [];
+    for (const re of LANGS) {
+      const m = voices.filter(v => re.test(v.lang || ''));
+      out.push(...m.filter(v => v.localService !== false), ...m.filter(v => v.localService === false));
+    }
+    return out;
+  };
   const NOTE = 'Pronunciation guide: plain English letters, syllables split by hyphens. aa as in father, ee as in see, oo as in moon, ay as in say, oh as in go, ri for the vowel ṛ, sh for both ś and ṣ, ch as in church. Retroflex ṭ ḍ ṇ are written as plain t d n, and stress is not marked: the IAST spelling is the exact form.';
+
+  let current = null; // the utterance now playing, kept referenced (see above)
+  let gen = 0;        // bumped on every click, so a superseded attempt stops retrying
+
+  // One attempt: resolves true once the word starts, false if the engine fails or stays silent.
+  function attempt(text, voice, wait) {
+    return new Promise(res => {
+      let done = false, started = false;
+      const finish = r => { if (!done) { done = true; clearTimeout(timer); res(r); } };
+      const u = new SpeechSynthesisUtterance(text);
+      if (voice) { u.voice = voice; u.lang = voice.lang; } else u.lang = 'hi-IN';
+      u.rate = 0.75;
+      u.onstart = () => { started = true; finish(true); };
+      u.onend = () => { if (current === u) current = null; finish(true); }; // some engines skip onstart for short words
+      u.onerror = e => { if (current === u) current = null; if (!started) finish(false); };
+      current = u;
+      const timer = setTimeout(() => finish(false), wait);
+      try { if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel(); } catch (e) {}
+      try { speechSynthesis.resume(); } catch (e) {}
+      try { speechSynthesis.speak(u); } catch (e) { finish(false); }
+    });
+  }
+  const voicesReady = () => new Promise(res => {
+    load(); if (voices.length) return res();
+    let t;
+    const fin = () => { clearTimeout(t); try { speechSynthesis.removeEventListener('voiceschanged', fin); } catch (e) {} load(); res(); };
+    try { speechSynthesis.addEventListener('voiceschanged', fin); } catch (e) {}
+    t = setTimeout(fin, 2000);
+  });
+
+  async function play(t, b, say) {
+    const my = ++gen;
+    load();
+    // When the voices are already known, the first speak() runs inside the click itself (iOS needs that).
+    if (!voices.length) { await voicesReady(); if (my !== gen) return; }
+    const list = candidates();
+    // Each voice gets two tries (the second covers Chrome's dropped speak), then lang-only as a last resort.
+    const plan = [];
+    for (const v of list) plan.push([v, v.localService === false ? 3000 : 1200], [v, 3000]);
+    plan.push([null, 3000]);
+    for (const [v, wait] of plan) {
+      if (my !== gen) return;
+      if (await attempt(t.deva, v, wait)) {
+        if (my !== gen) return;
+        b.classList.add('speaking');
+        const u = current;
+        const off = () => b.classList.remove('speaking');
+        if (u) { const e = u.onend, r = u.onerror; u.onend = ev => { off(); e && e(ev); }; u.onerror = ev => { off(); r && r(ev); }; } else off();
+        say('');
+        KTU.announce(`Playing ${t.iast}${v ? ' with the ' + v.name + ' voice' : ''}. This is an approximation.`);
+        KTU.phEv('pronounce', { term: t.id });
+        return;
+      }
+    }
+    if (my !== gen) return;
+    try { speechSynthesis.cancel(); } catch (e) {}
+    say(list.length
+      ? 'Your device has a Hindi voice, but it did not play this word. Try again, or use the written guide: ' + t.pron + '.'
+      : 'No Hindi or Sanskrit voice is installed in this browser, so nothing can be played. Use the written guide: ' + t.pron + '.');
+  }
 
   function sayBtn(t, compact) {
     if (!ok) return null; // no speech engine: show the written guide only, never a dead button
     const b = h('button', { class: 'say', type: 'button', 'aria-label': `Listen to ${t.iast} (approximate, read by your device's Hindi voice)` },
       KTU.icon('speaker'), compact ? null : 'Listen');
-    b.addEventListener('click', () => {
-      load();
-      const v = pick();
-      if (!v) {
-        const msg = 'No Hindi or Sanskrit voice is installed in this browser, so nothing can be played. Use the written guide: ' + t.pron + '.';
-        KTU.announce(msg);
-        b.setAttribute('title', msg);
-        const note = b.parentElement && b.parentElement.querySelector('.say-msg');
-        if (note) note.textContent = msg;
-        return;
-      }
-      speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(t.deva);
-      u.voice = v; u.lang = v.lang; u.rate = 0.75;
-      u.onstart = () => b.classList.add('speaking');
-      u.onend = u.onerror = () => b.classList.remove('speaking');
-      speechSynthesis.speak(u);
-      KTU.announce(`Playing ${t.iast} with the ${v.name} voice. This is an approximation.`);
-      KTU.phEv('pronounce', { term: t.id });
-    });
+    const say = msg => {
+      const box = b.closest('.pronbox'), note = box && box.querySelector('.say-msg');
+      if (note) note.textContent = msg;
+      if (msg) { KTU.announce(msg); b.setAttribute('title', msg); } else b.removeAttribute('title');
+    };
+    b.addEventListener('click', () => { play(t, b, say); });
     return b;
   }
   // The pronunciation line used in the glossary and the term popover.
