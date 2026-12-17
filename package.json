@@ -1,0 +1,20 @@
+{
+  "name": "kautilyas-treasury",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Kautilya's Treasury: an interactive reading of Arthaśāstra Book II, Chapters V–XII (treasury, audit and embezzlement).",
+  "scripts": {
+    "data": "python3 src/build_data.py",
+    "build": "python3 src/build_data.py && python3 build/build.py",
+    "test:engine": "node build/test/engine.test.js",
+    "test:e2e": "node build/test/e2e.js",
+    "test": "node build/test/engine.test.js && node build/test/e2e.js",
+    "assets": "node scripts/render-assets.js",
+    "serve": "python3 -m http.server 8000 --directory site",
+    "audit:a11y": "node scripts/axe-audit.js"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0",
+    "axe-core": "^4.14.1"
+  }
+}

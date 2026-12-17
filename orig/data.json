@@ -1,0 +1,3250 @@
+{
+ "verses": [
+  {
+   "id": "KA 2.5.1",
+   "ch": 5,
+   "sa": "samnidhātā kośa.gṛhaṃ paṇya.gṛhaṃ koṣṭha.agāraṃ kupya.gṛham āyudha.agāraṃ bandhana.agāraṃ ca kārayet",
+   "kangle": "The Director of Stores should cause to be built a treasury, a ware-house, a magazine, a store for forest produce, an armoury and a prison-house.",
+   "sham": "The Chamberlain … shall see to the construction of the treasury-house, trading-house, the store-house of grains, the storehouse of forest produce, the armoury and the jail.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V",
+   "diff": "Kangle renders sannidhātṛ as 'Director of Stores'; Shamasastry as 'Chamberlain'."
+  },
+  {
+   "id": "KA 2.5.3",
+   "ch": 5,
+   "sa": "tasya-upari-ubhayato.niṣedhaṃ sa-pragrīvam aiṣṭakaṃ bhāṇḍa.vāhinī.parikṣiptaṃ kośa.gṛhaṃ kārayet, prāsādaṃ vā",
+   "kangle": "On that he should cause a treasure-house to be made … built of bricks … or, (he should cause to be built only) an (above-the-ground) palace.",
+   "sham": "Above this chamber, the treasury house closed on both sides, with projecting roofs … shall be built of bricks.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.4",
+   "ch": 5,
+   "sa": "jana.pada.ante dhruva.nidhim āpad.artham abhityaktaiḥ kārayet",
+   "kangle": "On the border of the country, he should cause a permanent treasure to be laid by persons condemned to death, as a provision against calamity.",
+   "sham": "He may employ outcast men (abhityakta-purusha) to build at the extreme boundary of the kingdom a palacious mansion to hold substantial treasure against dangers and calamities.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V",
+   "diff": "Kangle: a buried reserve laid by men condemned to death, so only the king knows the place; Shamasastry: a mansion built by outcast men."
+  },
+  {
+   "id": "KA 2.5.8",
+   "ch": 5,
+   "sa": "tat.jāta.karaṇa.adhiṣṭhitaḥ purāṇaṃ navaṃ ca ratnaṃ sāraṃ phalgu kupyaṃ vā pratigṛhṇīyāt",
+   "kangle": "Presiding over bureaus of experts for the different products, he should receive gems, articles of high value, articles of small value and forest produce, whether old or new.",
+   "sham": "Assisted by experts having necessary qualifications …, the chamberlain shall attend to the business of receiving gems either old or new, as well as raw materials of superior or inferior value.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.9",
+   "ch": 5,
+   "sa": "tatra ratna.upadhāv uttamo daṇḍaḥ kartuḥ kārayituś ca sāra.upadhau madhyamaḥ, phalgu.kupya.upadhau tat-ca tāvat-ca daṇḍaḥ",
+   "kangle": "… fraud concerning gems the highest fine for violence … on the perpetrator and the instigator, … articles of high value the middle fine, … small value and forest produce (making good) the same and an equal amount as fine.",
+   "sham": "In cases of deception in gems, both the deceiver and the abettor shall be punished with the highest amercement; … superior commodities, … the middle-most amercement; … inferior value, … restore the same, and pay a fine equal to value.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.10",
+   "ch": 5,
+   "sa": "rūpa.darśaka.viśuddhaṃ hiraṇyaṃ pratigṛhṇīyāt",
+   "kangle": "He should accept money certified as genuine by the Examiner of Coins.",
+   "sham": "He shall receive only such gold coins as have been declared to be pure by the examiner of coins.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.11",
+   "ch": 5,
+   "sa": "aśuddhaṃ chedayet",
+   "kangle": "He should cut counterfeit (coins).",
+   "sham": "Counterfeit coins shall be cut into pieces.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.12",
+   "ch": 5,
+   "sa": "āhartuḥ pūrvaḥ sāhasa.daṇḍaḥ",
+   "kangle": "One who brings (such coins) shall be fined the lowest fine for violence.",
+   "sham": "Whoever brings in counterfeit coins shall be punished with the first amercement.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.13",
+   "ch": 5,
+   "sa": "śuddhaṃ pūrṇam abhinavaṃ ca dhānyaṃ pratigṛhṇīyāt",
+   "kangle": "He should accept corn that is clean, full (in measure) and new.",
+   "sham": "Grains pure and fresh shall be received in full measures;",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.14",
+   "ch": 5,
+   "sa": "viparyaye mūlya.dviguṇo daṇḍaḥ",
+   "kangle": "In case the opposite kind is brought in, the fine shall be double the price.",
+   "sham": "otherwise a fine of twice the value of the grains shall be imposed.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.15",
+   "ch": 5,
+   "sa": "tena paṇyaṃ kupyam āyudhaṃ ca vyākhyātam",
+   "kangle": "By that are explained the commodities, the forest produce and the weapons (to be received in the stores).",
+   "sham": "The same rule shall hold good with the receipt of merchandise, raw materials, and weapons.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.16",
+   "ch": 5,
+   "sa": "sarva.adhikaraṇeṣu yukta.upayukta.tatpuruṣāṇāṃ paṇa.ādi.catuṣ.paṇa.parama.apahāreṣu pūrva.madhyama.uttama.vadhā daṇḍāḥ",
+   "kangle": "In all departments, the punishments for officers, subordinates and servants, in cases of defalcation up to one paṇa and beyond that … up to four paṇas, shall be the lowest, the middle, the highest fines and death.",
+   "sham": "In all departments, whoever, whether as an officer (yukta), a clerk (upayukta), or a servant (tatpurusha), misappropriates sums from one to four panas … shall be punished with the first, middlemost, and highest amercements and death respectively.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.17",
+   "ch": 5,
+   "sa": "kośa.adhiṣṭhitasya kośa.avacchede ghātaḥ",
+   "kangle": "For one in charge of the treasury, execution (shall be the punishment) for robbing the treasury.",
+   "sham": "If the officer who is in charge of the treasury causes loss in money, he shall be whipped (ghátah).",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V",
+   "diff": "ghāta: Kangle 'execution' for robbing the treasury; Shamasastry 'whipped' for causing loss."
+  },
+  {
+   "id": "KA 2.5.18",
+   "ch": 5,
+   "sa": "tad.vaiyāvṛtya.karāṇām ardha.daṇḍāḥ",
+   "kangle": "For those who help them, (the punishment shall be) half the fines.",
+   "sham": "… while his abettors shall receive half the punishment;",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.19",
+   "ch": 5,
+   "sa": "paribhāṣaṇam avijñāte",
+   "kangle": "Reproof (only), if they were not aware.",
+   "sham": "if the loss is due to ignorance, he shall be censured.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.5.20",
+   "ch": 5,
+   "sa": "corāṇām abhipradharṣaṇe citro ghātaḥ",
+   "kangle": "For thieves, in case of breaking open (the treasury), death by torture (shall be the punishment).",
+   "sham": "If, with the intention of giving a hint, robbers are frightened (by the guards), (the latter) shall be tortured to death.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V",
+   "diff": "Kangle: the thieves who break in are tortured to death; Shamasastry: guards who warn robbers are."
+  },
+  {
+   "id": "KA 2.5.21",
+   "ch": 5,
+   "sa": "tasmād āpta.puruWa.adhiṣṭhitaḥ samnidhātā nicayān anutiṣṭhet",
+   "kangle": "Therefore, with trustworthy men under him, the Director of Stores should bring the stores into being.",
+   "sham": "Hence assisted by trustworthy persons, the chamberlain shall attend to the business of revenue collection.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V",
+   "diff": "Kangle: the Director builds up the stores; Shamasastry: the chamberlain collects revenue."
+  },
+  {
+   "id": "KA 2.5.22",
+   "ch": 5,
+   "sa": "bāhyam abhyantaraṃ cāyaṃ vidyād varṣa.śatād api | yathā pṛṣṭo na sajjeta vyaye śeṣe ca sañcaye",
+   "kangle": "He should be conversant with receipts from outside and inside even after a hundred years, so that when asked he would not falter in respect of expenditure, balance and collections.",
+   "sham": "He shall have so thorough a knowledge of both external and internal incomes running even for a hundred years that, when questioned, he can point out without hesitation the exact amount of net balance …",
+   "shamRef": "Shamasastry 1915, Book II, Chapter V"
+  },
+  {
+   "id": "KA 2.6.1",
+   "ch": 6,
+   "sa": "samāhartā durgaṃ rāṣṭraṃ khaniṃ setuṃ vanaṃ vrajaṃ vaṇik.pathaṃ ca-avekṣeta",
+   "kangle": "The Administrator should attend to the fort, the country, mines, irrigation works, forests, herds and trade-routes (as the main sources of revenue).",
+   "sham": "The Collector-General shall attend to (the collection of revenue from) forts (durga), country-parts (ráshtra), mines (khani), buildings and gardens (setu), forests (vana), herds of cattle (vraja), and roads of traffic (vanikpatha).",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI",
+   "diff": "Kangle calls the samāhartṛ 'Administrator' and notes he is not a mere collector of revenue; Shamasastry calls him 'Collector-General'."
+  },
+  {
+   "id": "KA 2.6.9",
+   "ch": 6,
+   "sa": "ity āya.śarīram",
+   "kangle": "This is the corpus of income.",
+   "sham": "All these form the body of income (áyasaríram).",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI"
+  },
+  {
+   "id": "KA 2.6.10",
+   "ch": 6,
+   "sa": "mūlyaṃ bhāgo vyājī parighaḥ klṛptaṃ rūpikam atyayaś ca-āya.mukham",
+   "kangle": "Price, share, surcharge, monopoly tax, fixed tax, manufacturing charge and penalty constitute the heads of income.",
+   "sham": "Capital (múla), share (bhága), premia (vyáji), parigha (?) fixed taxes (klripta), premia on coins (rúpika), and fixed fines (atyaya) are the several forms of revenue (áyamukha).",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI"
+  },
+  {
+   "id": "KA 2.6.11",
+   "ch": 6,
+   "sa": "deva.pitṛ.pūjā.dāna.artham, svasti.vācanam, antaḥpuram, mahānasam, dūta.prāvartimam, koṣṭha.agāram, āyudha.agāram, paṇya.gṛham, kupya.gṛham, karma.anto, viṣṭiḥ, patti.aśva.ratha.dvipa.parigraho, go.maṇḍalam, paśu.mṛga.pakṣi.vyāla.vāṭāḥ, kāṣṭha.tṛṇa.vāṭāś ca-iti vyaya.śarīram",
+   "kangle": "What is intended for the worship of gods and manes and for charity, … the royal palace, the kitchen, … the magazine, the armoury, … — these constitute the corpus of expenditure.",
+   "sham": "The chanting of auspicious hymns …, the harem, the kitchen, …, the store-house, the armoury, … constitute the body of expenditure (vyayasaríram).",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI"
+  },
+  {
+   "id": "KA 2.6.13",
+   "ch": 6,
+   "sa": "karaṇīyaṃ siddhaṃ śeṣam āya.vyayau nīvī ca",
+   "kangle": "The (revenue) estimate, accrued revenue, outstanding revenue, income and expenditure and balance (are items in accounting).",
+   "sham": "He shall also pay attention to the work in hand (karaníya), the work accomplished (siddham), part of a work in hand (sésha), receipts, expenditure, and net balance.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI",
+   "diff": "Kangle reads karaṇīya, siddha and śeṣa as revenue estimate, accrued and outstanding revenue; Shamasastry as work in hand, work accomplished and part of a work."
+  },
+  {
+   "id": "KA 2.6.14",
+   "ch": 6,
+   "sa": "saṃsthānaṃ pracāraḥ śarīra.avasthāpanam ādānaṃ sarva.samudaya.piṇḍaḥ sañjātaṃ etat karaṇīyam",
+   "kangle": "The place, the sphere of activity, laying down the corpus (of income), receipts, the total of all (items of) revenue (and) the grand total, — this is (revenue) estimate.",
+   "sham": "The business of upkeeping the government (samsthánam), the routine work (prachárah), the collection of necessaries of life, the collection and audit of all kinds of revenue,—these constitute the work in hand.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI"
+  },
+  {
+   "id": "KA 2.6.15",
+   "ch": 6,
+   "sa": "kośa.arpitaṃ rāja.hāraḥ pura.vyayaś ca praviṣṭaṃ parama.saṃvatsara.anuvṛttaṃ śāsana.muktaṃ mukha.ājñaptaṃ ca-apātanīyaṃ etat siddham",
+   "kangle": "Deliveries into the treasury, what is taken by the king, … what is carried forward from last year, what is released by a decree and what is ordered by word of mouth … — this is accrued revenue.",
+   "sham": "That which has been credited to the treasury; that which has been taken by the king; that which has been spent in connection with the capital city … —all these constitute the work accomplished.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI"
+  },
+  {
+   "id": "KA 2.6.16",
+   "ch": 6,
+   "sa": "siddhi.karma.yogaḥ daṇḍa.śeṣam āharaṇīyaṃ balāt.kṛta.pratiṣṭabdham avamṛṣṭaṃ ca praśodhyaṃ etat-śeṣam, asāram alpa.sāraṃ ca",
+   "kangle": "Acquiring (the fruits) on completion (of an undertaking), the remainder of fines, … what is withheld by force and what is used (by officers) … — this is outstanding revenue.",
+   "sham": "Preparation of plans for profitable works, balance of fines due, demand for arrears of revenue kept in abeyance, and examination of accounts,—these constitute what is called part of a work in hand.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI"
+  },
+  {
+   "id": "KA 2.6.17",
+   "ch": 6,
+   "sa": "vartamānaḥ paryuṣito 'nya.jātaś ca-āyaḥ",
+   "kangle": "Current, outstanding and derived from other sources is (the three-fold) income.",
+   "sham": "Receipts may be (1) current, (2) last balance, and (3) accidental (anyajátah).",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI"
+  },
+  {
+   "id": "KA 2.6.22",
+   "ch": 6,
+   "sa": "vikriye paṇyānām argha.vṛddhir upajā, māna.unmāna.viśeṣo vyājī, kraya.saṅgharṣe vārdha.vṛddhiḥ ity āyaḥ",
+   "kangle": "Accretion, viz., increase in the price of commodities at the time of sale, excess in weights and measures called surcharge or the increase in price because of competition for purchase, — this is (also) income.",
+   "sham": "The rise in price of merchandise due to the use of different weights and measures in selling is termed vyáji; the enhancement of price due to bidding among buyers is also another source of profit.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI"
+  },
+  {
+   "id": "KA 2.6.23",
+   "ch": 6,
+   "sa": "nityo nitya.utpādiko lābho lābha.utpādika iti vyayaḥ",
+   "kangle": "Current (expenditure), that arising out of current, gain (and) that arising out of gain, — this is (four-fold) expenditure.",
+   "sham": "Expenditure is of two kinds—daily expenditure and profitable expenditure.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI",
+   "diff": "Kangle counts four kinds of expenditure; Shamasastry two."
+  },
+  {
+   "id": "KA 2.6.27",
+   "ch": 6,
+   "sa": "sañjātād āya.vyaya.viśuddhā nīvī, prāptā ca-anuvṛttā ca",
+   "kangle": "What is left over after calculation of income and expenditure from the total of revenue-items is the balance, received and carried forward.",
+   "sham": "That which remains after deducting all the expenditure already incurred and excluding all revenue to be realised is net balance (nívi) which may have been either just realised or brought forward.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI"
+  },
+  {
+   "id": "KA 2.6.28",
+   "ch": 6,
+   "sa": "evaṃ kuryāt samudayaṃ vṛddhiṃ ca-āyasya darśayet | hrāsaṃ vyayasya ca prājñaḥ sādhayec ca viparyayam",
+   "kangle": "Thus the wise (Administrator) should fix the revenue and show an increase in income and decrease in expenditure and should remedy the opposite (of these).",
+   "sham": "Thus a wise collector-general shall conduct the work of revenue-collection, increasing the income and decreasing the expenditure.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VI"
+  },
+  {
+   "id": "KA 2.7.1",
+   "ch": 7,
+   "sa": "akṣa.paṭalam adhyakṣaḥ prān.mukham udan.mukhaṃ vā vibhakta.upasthānaṃ nibandha.pustaka.sthānaṃ kārayet",
+   "kangle": "The Superintendent should cause the Records Office to be built facing the east or the north, with separate halls, (as) a place for record-books.",
+   "sham": "The superintendent of accounts shall have the accountant's office constructed with its door facing either the north or the east, with seats (for clerks) kept apart and with shelves of account-books well arranged.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.2",
+   "ch": 7,
+   "sa": "tatra-adhikaraṇānāṃ saṅkhyā.pracāra.sañjāta.agram, karma.antānāṃ dravya.prayoga.vṛddhi.kṣaya.vyaya.prayāma.vyājī.yoga.sthāna.vetana.-viṣṭi.pramāṇam, ratna.sāra.phalgu.kupyānām argha.prativarṇaka.māna.pratimāna.unmāna.avamāna.bhāṇḍam, deśa.grāma.jāti.kula.saṅghānāṃ dharma.vyavahāra.caritra.saṃsthānam, rāja.upajīvināṃ pragraha.pradeśa.bhoga.parihāra.bhakta.vetana.lābham, rājñaś ca patnī.putrāṇāṃ ratna.bhūmi.lābhaṃ nirdeśa.utpātika.pratīkāra.lābham, mitra.amitrāṇāṃ ca sandhi.vigraha.pradāna.ādānaṃ nibandha.pustakasthaṃ kārayet",
+   "kangle": "There he should cause to be entered in the record-books: the extent of the number, activity and total (income) of the departments; … laws, transactions, customs and fixed rules of regions, villages, castes, families and corporations; …",
+   "sham": "… the history of customs, professions, and transactions of countries, villages, families, and corporations; … all these shall be regularly entered in prescribed registers.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.3",
+   "ch": 7,
+   "sa": "tataḥ sarva.adhikaraṇānāṃ karaṇīyaṃ siddhaṃ śeṣam āya.vyayau nīvīm upasthānaṃ pracāraṃ caritraṃ saṃsthānaṃ ca nibandhena prayacchet",
+   "kangle": "From that he should hand over in writing the (revenue) estimate, accrued revenue, outstanding revenue, income and expenditure, balance, (the time for) attendance (for audit), (sphere of) activity, customs and fixed rules, to all the departments.",
+   "sham": "From these books the superintendent shall furnish the accounts as to the forms of work in hand, of works accomplished, of part of works in hand, of receipts, of expenditure, of net balance … in each of the several departments.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.4",
+   "ch": 7,
+   "sa": "uttama.madhyama.avareṣu ca karmasu taj.jātikam adhyakṣaṃ kuryāt, sāmudayikeṣv avaklṛptikaṃ yam upahatya rājā na-anutapyeta",
+   "kangle": "… over (works) bringing in revenue, a suitable (officer), by injuring whom (if necessary), the king would not regret.",
+   "sham": "To supervise works of high, middling and low description, superintendents with corresponding qualifications shall be employed. The king will have to suffer in the end if he curtails the fixed amount of expenditure on profitable works.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII",
+   "diff": "Kangle: put on revenue work an officer the king could punish without regret; Shamasastry: the king suffers if he cuts spending on profitable works."
+  },
+  {
+   "id": "KA 2.7.5",
+   "ch": 7,
+   "sa": "sahagrāhiṇaḥ pratibhuvaḥ karma.upajīvinaḥ putrā bhrātaro bhāryā duhitaro bhṛtyāś ca-asya karmac.chedaṃ vaheyuḥ",
+   "kangle": "His co-receivers, sureties, those living on his work, his sons, brothers, wives, daughters and servants shall bear the loss (incurred) in the work.",
+   "sham": "… his sureties who conjointly received (wages?) from the government, or his sons, brothers, wives, daughters or servants living upon his work shall bear the loss caused to the Government.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.6",
+   "ch": 7,
+   "sa": "tri.śataṃ catuḥ.pañcāśat-ca-ahorātrāṇāṃ karma.saṃvatsaraḥ",
+   "kangle": "Three hundred and fifty-four days and nights constitute the year of work.",
+   "sham": "The work of 354 days and nights is a year.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.7",
+   "ch": 7,
+   "sa": "tam āṣāḍhī.paryavasānam ūnaṃ pūrṇaṃ vā dadyāt",
+   "kangle": "He should fix that as ending on the full moon day in Āṣāḍha, (whether) short or full.",
+   "sham": "Such a work shall be paid for more or less in proportion to its quantity at the end of the month, Ashádha (about the middle of July).",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.8",
+   "ch": 7,
+   "sa": "karaṇa.adhiṣṭhitam adhimāsakaṃ kuryāt",
+   "kangle": "He should provide the intercalary month with a (separate) bureau.",
+   "sham": "(The work during) the intercalary month shall be (separately) calculated.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.9",
+   "ch": 7,
+   "sa": "apasarpa.adhiṣṭhitañca pracāram",
+   "kangle": "And (he should have) the activity (of departments) watched by spies.",
+   "sham": "A government officer, not caring to know the information gathered by espionage … may occasion loss of revenue to the government …",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII",
+   "diff": "Kangle: the superintendent has departments watched by spies; Shamasastry: an officer who ignores spies' reports causes loss."
+  },
+  {
+   "id": "KA 2.7.15",
+   "ch": 7,
+   "sa": "yathā.aparādham iti kauṭilyaḥ",
+   "kangle": "'(The fine shall be) in conformity with the offence,' says Kautilya.",
+   "sham": "But Kautilya says that it shall be proportional to the guilt.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.16",
+   "ch": 7,
+   "sa": "gāṇanikyāni āṣāḍhīm āgaccheyuḥ",
+   "kangle": "The accounts should come in on the Āṣāḍha full moon day.",
+   "sham": "Accounts shall be submitted in the month of Ashádha.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.17",
+   "ch": 7,
+   "sa": "āgatānāṃ samudra.pustaka.bhāṇḍa.nīvīkānām ekatra.asambhāṣā.avarodhaṃ kārayet",
+   "kangle": "When the (officers) have come with sealed account books and balances in sealed containers, he should impose restriction in one place, not allowing conversation (among them).",
+   "sham": "When they … present themselves with sealed books, commodities and net revenue, they shall all be kept apart in one place so that they cannot carry on conversation with each other.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.18",
+   "ch": 7,
+   "sa": "āya.vyaya.nīvīnām agrāṇi śrutvā nīvīm avahārayet",
+   "kangle": "After hearing the totals of income, expenditure and balance, he should cause the balance to be taken away (to the treasury).",
+   "sham": "Having heard from them the totals of receipts, expenditure, and net revenue, the net amount shall be received.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.19",
+   "ch": 7,
+   "sa": "yac ca-agrād āyasya-antara.parṇe nīvyāṃ vardheta vyayasya vā yat parihāpayet, tad aṣṭa.guṇam adhyakṣaṃ dāpayet",
+   "kangle": "And he should make the superintendent pay eightfold whatever may increase in the balance over the total of income … or whatever the (officer) may cause to decrease (from the balance) because of (the inflation of) expenditure.",
+   "sham": "By how much the superintendent of a department augments the net total of its revenue … he shall be rewarded eight times that amount.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII",
+   "diff": "Kangle: the superintendent pays eight times a discrepancy; Shamasastry: he is rewarded eight times an increase."
+  },
+  {
+   "id": "KA 2.7.21",
+   "ch": 7,
+   "sa": "yathā.kālam anāgatānām apustaka.bhāṇḍa.nīvīkānāṃ vā deya.daśa.bandho daṇḍaḥ",
+   "kangle": "For (officers) not coming at the proper time or coming without the account-books and balances, the fine shall be one-tenth of the amount due.",
+   "sham": "Those accountants who do not present themselves in time or do not produce their account books along with the net revenue shall be fined ten times the amount due from them.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII",
+   "diff": "daśabandha: Kangle 'one-tenth'; Shamasastry 'ten times'."
+  },
+  {
+   "id": "KA 2.7.22",
+   "ch": 7,
+   "sa": "kārmike ca-upasthite kāraṇikasya-apratibadhnataḥ pūrvaḥ sāhasa.daṇḍaḥ",
+   "kangle": "And if, when the works officer presents himself, the accounts officer is not ready for audit, the lowest fine for violence (shall be imposed).",
+   "sham": "When a superintendent of accounts (káranika) does not at once proceed to receive and check the accounts when the clerks (kármika) are ready, he shall be punished with the first amercement.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII",
+   "diff": "Kangle: kāraṇika is the accounts officer, kārmika the works officer; Shamasastry: superintendent of accounts and clerks."
+  },
+  {
+   "id": "KA 2.7.23",
+   "ch": 7,
+   "sa": "viparyaye kārmikasya dvi.guṇaḥ",
+   "kangle": "In the reverse case, the fine for the works officer (shall be) double.",
+   "sham": "In the reverse case (i.e., when the clerks are not ready), the clerks shall be punished with double the first amercement.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.25",
+   "ch": 7,
+   "sa": "pṛthag.bhūto mithyā.vādī ca-eṣām uttamaṃ daṇḍaṃ dadyāt",
+   "kangle": "And among these he who makes a divergent statement or speaks falsely shall pay the highest fine (for violence).",
+   "sham": "Whoever of these … is of undivided counsel or keeps himself aloof, or utters falsehood shall be punished with the highest amercement.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.26",
+   "ch": 7,
+   "sa": "akṛta.aho.rūpa.haraṃ māsam ākāṅkṣeta",
+   "kangle": "He should wait for one month, if the (officer) has not brought in the day-to-day accounts.",
+   "sham": "When an accountant has not prepared the table of daily accounts (akritáhorúpaharam), he may be given a month more (for its preparation).",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.27",
+   "ch": 7,
+   "sa": "māsād ūrdhvaṃ māsa.dviśata.uttaraṃ daṇḍaṃ dadyāt",
+   "kangle": "After the month, the (officer) shall pay a fine of two hundred paṇas increased (by that amount) for each succeeding month.",
+   "sham": "After the lapse of one month he shall be fined at the rate of 200 panas for each month (during which he delays the accounts).",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.30",
+   "ch": 7,
+   "sa": "divasa.pañca.rātra.pakṣa.māsa.cāturmāsya.saṃvatsaraiś ca pratisamānayet",
+   "kangle": "And he should check (the accounts) for each day, group of five days, fortnight, month, four months and year.",
+   "sham": "It shall also be verified with reference to (such divisions of time as) days, five nights, pakshás, months, four-months, and the year.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.31",
+   "ch": 7,
+   "sa": "vyuṣṭa.deśa.kāla.mukha.utpatti.anuvṛtti.pramāṇa.dāyaka.dāpaka.-nibandhaka.pratigrāhakaiś ca-ayaṃ samānayet",
+   "kangle": "He should check the income with reference to the period, place, time, head of income, source, bringing forward, quantity, the payer, the person causing payment to be made, the recorder and the receiver.",
+   "sham": "The receipt shall be verified with reference to the place and time …, the person who has paid it, the person who caused its payment, the officer who fixed the amount payable, and the officer who received it.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.32",
+   "ch": 7,
+   "sa": "vyuṣṭa.deśa.kāla.mukha.lābha.kāraṇa.deya.yoga.pramāṇa.ājñāpaka.-uddhāraka.vidhātṛka.pratigrāhakaiś ca vyayaṃ samānayet",
+   "kangle": "He should check the expenditure with reference to the period, place, time, head (of expenditure), gain, occasion, the thing given, its use and amount, the person who orders, the person who takes out, the person who delivers and the receiver.",
+   "sham": "The expenditure shall be verified with reference to … the amount payable, the amount paid, the person who ordered the collection, the person who remitted the same, the person who delivered it, and the person who finally received it.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.33",
+   "ch": 7,
+   "sa": "vyuṣṭa.deśa.kāla.mukha.anuvartana.rūpa.lakṣaṇa.pramāṇa.nikṣepa.-bhājana.gopāyakaiś ca nīvīṃ samānayet",
+   "kangle": "He should check the balance with reference to the period, place, time, head, bringing forward, the article, its characteristics, amount, the vessel in which it is deposited and the person guarding it.",
+   "sham": "Likewise the net revenue shall be verified with reference to the place, time, and source pertaining to it, its standard of fineness and quantity, and the persons who are employed to guard the deposits and magazines.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.34",
+   "ch": 7,
+   "sa": "rāja.arthe kāraṇikasya-apratibadhnataḥ pratiṣedhayato vā-ājñāṃ nibandhād āya.vyayam anyathā nīvīm avalikhato dvi.guṇaḥ",
+   "kangle": "If, in an affair of the king, the accounts officer … disregards an order or changes the income and expenditure in a way different from the written order, the lowest fine for violence (shall be imposed).",
+   "sham": "When an officer (káranika) does not facilitate or prevents the execution of the king's order, or renders the receipts and expenditure otherwise than prescribed, he shall be punished with the first amercement.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.35",
+   "ch": 7,
+   "sa": "krama.avahīnam utkramam avijñātaṃ punar.uktaṃ vā vastukam avalikhato dvādaśa.paṇo daṇḍaḥ",
+   "kangle": "For one writing down an item (in the accounts) without any order or in a wrong order or in an illegible manner, or twice over, the fine is twelve paṇas.",
+   "sham": "Any clerk who violates or deviates from the prescribed form of writing accounts, enters what is unknown to him, or makes double or treble entries (punaruktam) shall be fined 12 panas.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.36",
+   "ch": 7,
+   "sa": "nīvīm avalikhato dvi.guṇaḥ",
+   "kangle": "For one writing down the balance (in any of these ways) the fine is double (that).",
+   "sham": "He who scrapes off the net total shall be doubly punished.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.37",
+   "ch": 7,
+   "sa": "bhakṣayato 'ṣṭa.guṇaḥ",
+   "kangle": "For one who swallows it, the fine is eight-fold.",
+   "sham": "He who eats it up shall be fined eight times.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.38",
+   "ch": 7,
+   "sa": "nāśayataḥ pañca.bandhaḥ pratidānaṃ ca",
+   "kangle": "For one who destroys it, the fine is one-fifth of the amount and restitution (of what is lost).",
+   "sham": "He who causes loss of revenue shall not only pay a fine equal to five times the amount lost (panchabandha), but also make good the loss.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII",
+   "diff": "pañcabandha: Kangle 'one-fifth'; Shamasastry 'five times'."
+  },
+  {
+   "id": "KA 2.7.39",
+   "ch": 7,
+   "sa": "mithyā.vāde steya.daṇḍaḥ",
+   "kangle": "In case of a false statement, the punishment is that for theft.",
+   "sham": "In case of uttering a lie, the punishment levied for theft shall be imposed.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.40",
+   "ch": 7,
+   "sa": "paścāt.pratijñāte dvi.guṇaḥ, prasmṛta.utpanne ca",
+   "kangle": "If admitted afterwards, (the fine is) double, so also if an item is forgotten and then brought in.",
+   "sham": "(When an entry lost or omitted) is made later or is made to appear as forgotten, but added later on recollection, the punishment shall be double the above.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.7.41",
+   "ch": 7,
+   "sa": "aparādhaṃ saheta-alpaṃ tuṣyed alpe 'pi ca-udaye | mahā.upakāraṃ ca-adhyakṣaṃ pragraheṇa-abhipūjayet",
+   "kangle": "The (king) should put up with a minor offence and should be content even when the revenue is small; and he should honour with favours the officer who confers great benefit (on the state).",
+   "sham": "The king shall forgive an offence when it is trifling, have satisfaction even when the revenue is scanty, and honour with rewards (pragraha) such of his superintendents as are of immense benefit to him.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VII"
+  },
+  {
+   "id": "KA 2.8.1",
+   "ch": 8,
+   "sa": "kośa.pūrvāḥ sarva.ārambhāḥ",
+   "kangle": "All undertakings are dependent first on the treasury.",
+   "sham": "All undertakings depend upon finance.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.2",
+   "ch": 8,
+   "sa": "tasmāt pūrvaṃ kośam avekṣeta",
+   "kangle": "Therefore, he should look to the treasury first.",
+   "sham": "Hence foremost attention shall be paid to the treasury.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.4",
+   "ch": 8,
+   "sa": "pratibandhaḥ prayogo vyavahāro 'vastāraḥ parihāpaṇam upabhogaḥ parivartanam apahāraś ca-iti kośa.kṣayaḥ",
+   "kangle": "Hindrance, lending, trading, concealment, causing loss, use, interchange and misappropriation, — these are (the causes of) depletion of the treasury.",
+   "sham": "Obstruction (pratibandha), loan (prayóga), trading (vyavahára), fabrication of accounts (avastára), causing the loss of revenue (parihápana), self-enjoyment (upabhóga), barter (parivartana), and defalcation (apahára) are the causes that tend to deplete the treasury.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII",
+   "diff": "avastāra: Kangle 'concealment' (shifting due dates); Shamasastry 'fabrication of accounts'."
+  },
+  {
+   "id": "KA 2.8.5",
+   "ch": 8,
+   "sa": "siddhīnām asādhanam anavatāraṇam apraveśanaṃ vā pratibandhaḥ",
+   "kangle": "Failure to carry out a work, failure to realize its fruit, or failure to deliver it (in the treasury), constitutes hindrance.",
+   "sham": "Failure to start an undertaking or to realise its results, or to credit its profits (to the treasury) is known as obstruction.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.6",
+   "ch": 8,
+   "sa": "tatra daśa.bandho daṇḍaḥ",
+   "kangle": "For that the fine is one-tenth (the amount involved).",
+   "sham": "Herein a fine of ten times the amount in question shall be imposed.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII",
+   "diff": "daśabandha: Kangle 'one-tenth'; Shamasastry 'ten times'."
+  },
+  {
+   "id": "KA 2.8.7",
+   "ch": 8,
+   "sa": "kośa.dravyāṇāṃ vṛddhi.prayogāḥ prayogaḥ",
+   "kangle": "Lending at interest of goods from the treasury is lending.",
+   "sham": "Lending the money of the treasury on periodical interest is a loan.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.8",
+   "ch": 8,
+   "sa": "paṇya.vyavahāro vyavahāraḥ",
+   "kangle": "Trading in (state) commodities is trading.",
+   "sham": "Carrying on trade by making use of government money is trading.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.9",
+   "ch": 8,
+   "sa": "tatra phala.dvi.guṇo daṇḍaḥ",
+   "kangle": "In those cases, the fine is double the fruit.",
+   "sham": "These two acts shall be punished with a fine of twice the profit earned.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.10",
+   "ch": 8,
+   "sa": "siddhaṃ kālam aprāptaṃ karoti-aprāptaṃ prāptaṃ vā-ity avastāraḥ",
+   "kangle": "If the (officer) makes the due date as not due or the date not due as due, that is concealment.",
+   "sham": "Whoever makes as unripe the ripe time or as ripe the unripe time (of revenue collection) is guilty of fabrication.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.11",
+   "ch": 8,
+   "sa": "tatra pañca.bandho daṇḍaḥ",
+   "kangle": "For that the fine is one-fifth.",
+   "sham": "Herein a fine of ten times the amount (panchabandha) shall be imposed.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII",
+   "diff": "pañcabandha: Kangle 'one-fifth'; Shamasastry 'ten times'."
+  },
+  {
+   "id": "KA 2.8.12",
+   "ch": 8,
+   "sa": "klṛptam āyaṃ parihāpayati vyayaṃ vā vivardhayati-iti parihāpaṇam",
+   "kangle": "If the (officer) causes a diminution of the revenue fixed or causes an increase in the expenditure sanctioned, that is causing loss.",
+   "sham": "Whoever lessens a fixed amount of income or enhances the expenditure is guilty of causing the loss of revenue.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.13",
+   "ch": 8,
+   "sa": "tatra hīna.catur.guṇo daṇḍaḥ",
+   "kangle": "For that the fine is four times the amount lost.",
+   "sham": "Herein a fine of four times the loss shall be imposed.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.14",
+   "ch": 8,
+   "sa": "svayam anyair vā rāja.dravyāṇām upabhojanam upabhogaḥ",
+   "kangle": "The use of the king's goods by oneself or allowing it by others is use.",
+   "sham": "Whoever enjoys himself or causes others to enjoy whatever belongs to the king is guilty of self-enjoyment.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.15",
+   "ch": 8,
+   "sa": "tatra ratna.upabhoge ghātaḥ, sāra.upabhoge madhyamaḥ sāhasa.daṇḍaḥ, phalgu.kupya.upabhoge tac ca tāvat-ca daṇḍaḥ",
+   "kangle": "For that, the punishment is execution for use of jewels, the middle fine for violence for use of articles of high value, (restitution of) that and an equal amount as fine for … small value and forest produce.",
+   "sham": "Herein death-sentence shall be passed for enjoying gems, middlemost amercement for enjoying valuable articles, and restoration of the articles together with a fine equal to their value …",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.16",
+   "ch": 8,
+   "sa": "rāja.dravyāṇām anya.dravyena-ādānaṃ parivartanam",
+   "kangle": "The appropriation of the king's goods by (the substitution of) other goods is interchange.",
+   "sham": "The act of exchanging government articles for (similar) articles of others is barter.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.17",
+   "ch": 8,
+   "sa": "tad upabhogena vyākhyātam",
+   "kangle": "That is explained by (rules concerning) use.",
+   "sham": "This offence is explained by self-enjoyment.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.18",
+   "ch": 8,
+   "sa": "siddham āyaṃ na praveśayati, nibaddhaṃ vyayaṃ na prayacchati, prāptāṃ nīvīṃ vipratijānīta ity apahāraḥ",
+   "kangle": "If the (officer) does not deliver the income that has accrued (or) does not pay the expenses put down in writing (or) denies the balance received, — that is misappropriation.",
+   "sham": "Whoever does not take into the treasury the fixed amount of revenue collected, or does not spend what is ordered to be spent, or misrepresents the net revenue collected is guilty of defalcation.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.19",
+   "ch": 8,
+   "sa": "tatra dvādaśa.guṇo daṇḍaḥ",
+   "kangle": "For that the fine is twelve times (the amount).",
+   "sham": "Herein a fine of twelve times the amount shall be imposed.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.20",
+   "ch": 8,
+   "sa": "teṣāṃ haraṇa.upāyāś catvāriṃśat",
+   "kangle": "Of those (officers) the ways of embezzlement are forty.",
+   "sham": "There are about forty ways of embezzlement:",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.21",
+   "ch": 8,
+   "sa": "pūrvaṃ siddhaṃ paścād avatāritam, paścāt siddhaṃ pūrvam avatāritam, sādhyaṃ na siddham, asādhyaṃ siddham, siddham asiddhaṃ kṛtam, asiddhaṃ siddhaṃ kṛtam, alpa.siddhaṃ bahu kṛtam, bahu.siddham alpaṃ kṛtam, anyat siddham anyat kṛtam, anyataḥ siddham anyataḥ kṛtam,-deyaṃ na dattam, adeyaṃ dattam, kāle na dattam, akāle dattam, alpaṃ dattaṃ bahu kṛtam, bahu dattam alpaṃ kṛtam, anyad dattam anyat kṛtam, anyato dattam anyataḥ kṛtam,-praviṣṭam apraviṣṭaṃ kṛtam, apraviṣṭaṃ praviṣṭaṃ kṛtam, kupyam adatta.mūlyaṃ praviṣṭam, datta.mūlyaṃ na praviṣṭaṃ saṅkṣepo vikṣepaḥ kṛtaḥ, vikṣepaḥ saṅkṣepo vā, mahā.argham alpa.argheṇa parivartitam, alpa.arghaṃ mahā.argheṇa vā samāropito 'rghaḥ, pratyavaropito vā, saṃvatsaro māsa.viṣamaḥ kṛtaḥ, māso divasa.viṣamo vā, samāgama.viṣamaḥ, mukha.viṣamaḥ, kārmika.viṣamaḥ nirvartana.viṣamaḥ, piṇḍa.viṣamaḥ, varṇa.viṣamaḥ, argha.viṣamaḥ, māna.viṣamaḥ, māpana.viṣamaḥ, bhājana.viṣamaḥ iti haraṇa.upāyāḥ",
+   "kangle": "What has accrued first is realized afterwards, what has accrued later is realized first, … — these are the (forty) ways of embezzlement.",
+   "sham": "what is realised earlier is entered later on; what is realised later is entered earlier; … these are the several ways of embezzlement.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.22",
+   "ch": 8,
+   "sa": "tatra-upayukta.nidhāyaka.nibandhaka.pratigrāhaka.dāyaka.dāpaka.-mantri.vaiyāvṛtya.karān eka.ekaśo 'nuyuñjīta",
+   "kangle": "In these cases, he should interrogate, each individually, the subordinate officer, the store-keeper, the recorder, the receiver, the person who pays, the person who causes the payment to be made, the adviser and the help-mate.",
+   "sham": "… the persons concerned such as the treasurer (nidháyaka), the prescriber (nibandhaka), the receiver (pratigráhaka), the payer (dáyaka), the person who caused the payment (dápaka), … shall each be separately examined.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII",
+   "diff": "nidhāyaka: Kangle 'store-keeper'; Shamasastry 'treasurer'."
+  },
+  {
+   "id": "KA 2.8.23",
+   "ch": 8,
+   "sa": "mithyā.vāde ca-eṣāṃ yukta.samo daṇḍaḥ",
+   "kangle": "And in case of a false statement by these, the fine shall be the same as for the officer (concerned).",
+   "sham": "If any one of these tells a lie, he shall receive the same punishment as the chief-officer, (yukta) who committed the offence.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.24",
+   "ch": 8,
+   "sa": "pracāre ca-avaghoṣayet \"amunā prakṛtena-upahatāḥ prajñāpayantu\" iti",
+   "kangle": "And he should issue a proclamation in the sphere of his activity, 'Those wronged by such and such an officer should communicate (it to us).'",
+   "sham": "A proclamation in public (prachára) shall be made to the effect 'whoever has suffered at the hands of this offender may make their grievances known to the king.'",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.25",
+   "ch": 8,
+   "sa": "prajñāpayato yathā.upaghātaṃ dāpayet",
+   "kangle": "To such as communicate, he should cause payment to be made in accordance with the injury suffered.",
+   "sham": "Those who respond to the call shall receive such compensation as is equal to the loss they have sustained.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.26",
+   "ch": 8,
+   "sa": "anekeṣu ca-abhiyogeṣv apavyayamānaḥ sakṛd eva para.uktaḥ sarvaṃ bhajeta",
+   "kangle": "And in case of many accusations, if the (officer) denies (all charges) and is proved guilty in a single case, he shall be liable for all.",
+   "sham": "When there are a number of offences in which a single officer is involved, and when his being guilty of parókta in any one of those charges has been established, he shall be answerable for all those offences.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.27",
+   "ch": 8,
+   "sa": "vaiṣamye sarvatra-anuyogaṃ dadyāt",
+   "kangle": "In case of partial admission, he shall stand trial in all cases.",
+   "sham": "Otherwise (i.e., when it is not established), he shall be tried for each of the charges.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.28",
+   "ch": 8,
+   "sa": "mahaty artha.apahāre ca-alpena-api siddhaḥ sarvaṃ bhajeta",
+   "kangle": "And in case of misappropriation of a large amount of money, if proved guilty with respect to even a small part of it, he shall be liable for all.",
+   "sham": "When a government servant has been proved to be guilty of having misappropriated part of a large sum in question, he shall be answerable for the whole.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.29",
+   "ch": 8,
+   "sa": "kṛta.pratighāta.avasthaḥ sūcako niṣpanna.arthaḥ ṣaṣṭham aṃśaṃ labheta, dvādaśam aṃśaṃ bhṛtakaḥ",
+   "kangle": "An informer, to whom a guarantee is given against reprisal (by the officer), should receive one-sixth part (of the amount involved), if the matter is proved, one-twelfth part, if (he happens to be) a state servant.",
+   "sham": "Any informant (súchaka) who supplies information about embezzlement … shall, if he succeeds in proving it, get as reward one-sixth of the amount in question; if … a government servant (bhritaka), … one-twelfth.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.31",
+   "ch": 8,
+   "sa": "aniṣpanne śārīraṃ hairaṇyaṃ vā daṇḍaṃ labheta, na ca-anugrāhyaḥ",
+   "kangle": "In case it is not proved, he shall receive corporal or monetary punishment, and no favour shall be shown to him.",
+   "sham": "An informant who fails to prove (his assertion) shall be liable to monetary or corporal punishment, and shall never be acquitted.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  },
+  {
+   "id": "KA 2.8.32",
+   "ch": 8,
+   "sa": "niṣpattau nikṣiped vādam ātmānaṃ vā-apavāhayet | abhiyukta.upajāpāt tu sūcako vadham āpnuyāt",
+   "kangle": "… (if) when the charge is being proved, the informer, at the instigation of the accused (officer), were to throw up the case or to make himself scarce, he shall be condemned to death.",
+   "sham": "Any informant who withdraws his assertion prevailed upon by the insinuations of the accused shall be condemned to death.",
+   "shamRef": "Shamasastry 1915, Book II, Chapter VIII"
+  }
+ ],
+ "terms": [
+  {
+   "id": "sannidhatr",
+   "iast": "sannidhātṛ",
+   "def": "Director of Stores: the officer who builds and runs the treasury, warehouse, granary, forest-produce store, armoury and prison, and receives goods into them.",
+   "verses": [
+    "KA 2.5.1",
+    "KA 2.5.21"
+   ],
+   "modern": "Head of treasury and stores (storekeeping and custody)",
+   "deva": "सन्निधातृ"
+  },
+  {
+   "id": "samahartr",
+   "iast": "samāhartṛ",
+   "def": "The Administrator: fixes what each source of revenue owes, prepares the estimate and keeps the revenue accounts.",
+   "verses": [
+    "KA 2.6.1",
+    "KA 2.6.28"
+   ],
+   "modern": "Chief revenue officer / finance controller",
+   "deva": "समाहर्तृ"
+  },
+  {
+   "id": "akshapatala",
+   "iast": "akṣapaṭala",
+   "def": "The records and audit office, where the record-books are kept and the year's accounts are presented and checked.",
+   "verses": [
+    "KA 2.7.1",
+    "KA 2.7.2"
+   ],
+   "modern": "Records office combined with internal audit",
+   "deva": "अक्षपटल"
+  },
+  {
+   "id": "akshapataladhyaksha",
+   "iast": "akṣapaṭalādhyakṣa",
+   "def": "Superintendent of the records and audit office.",
+   "verses": [
+    "KA 2.7.1",
+    "KA 2.7.3"
+   ],
+   "modern": "Head of internal audit",
+   "deva": "अक्षपटलाध्यक्ष"
+  },
+  {
+   "id": "koshagriha",
+   "iast": "kośagṛha",
+   "def": "The treasure-house, built of brick over an underground cellar.",
+   "verses": [
+    "KA 2.5.1",
+    "KA 2.5.3"
+   ],
+   "deva": "कोशगृह"
+  },
+  {
+   "id": "dhruvanidhi",
+   "iast": "dhruvanidhi",
+   "def": "A permanent reserve treasure kept on the border of the country against calamity.",
+   "verses": [
+    "KA 2.5.4"
+   ],
+   "modern": "Contingency reserve",
+   "deva": "ध्रुवनिधि"
+  },
+  {
+   "id": "rupadarshaka",
+   "iast": "rūpadarśaka",
+   "def": "Examiner of Coins: certifies coin as genuine before the stores accept it.",
+   "verses": [
+    "KA 2.5.10"
+   ],
+   "modern": "Assay / cash verification",
+   "deva": "रूपदर्शक"
+  },
+  {
+   "id": "sahasadanda",
+   "iast": "sāhasadaṇḍa",
+   "def": "'Fine for violence', the standard scale of fines in three grades: lowest, middle and highest.",
+   "verses": [
+    "KA 2.5.12",
+    "KA 2.5.16"
+   ],
+   "deva": "साहसदण्ड"
+  },
+  {
+   "id": "ayasharira",
+   "iast": "āyaśarīra",
+   "def": "The 'body' of income: the seven sources of revenue (fort, country, mines, irrigation works, forests, herds, trade-routes).",
+   "verses": [
+    "KA 2.6.1",
+    "KA 2.6.9"
+   ],
+   "modern": "Revenue streams",
+   "deva": "आयशरीर"
+  },
+  {
+   "id": "ayamukha",
+   "iast": "āyamukha",
+   "def": "The heads of income: price, share, surcharge, monopoly tax, fixed tax, manufacturing charge and penalty.",
+   "verses": [
+    "KA 2.6.10"
+   ],
+   "modern": "Revenue categories in a chart of accounts",
+   "deva": "आयमुख"
+  },
+  {
+   "id": "vyayasharira",
+   "iast": "vyayaśarīra",
+   "def": "The 'body' of expenditure: worship, the palace, kitchen, stores, factories, army, herds and parks.",
+   "verses": [
+    "KA 2.6.11"
+   ],
+   "modern": "Cost centres",
+   "deva": "व्ययशरीर"
+  },
+  {
+   "id": "vyaji",
+   "iast": "vyājī",
+   "def": "A surcharge taken in measure or weight when goods are received or sold.",
+   "verses": [
+    "KA 2.6.10",
+    "KA 2.6.22"
+   ],
+   "deva": "व्याजी"
+  },
+  {
+   "id": "karaniya",
+   "iast": "karaṇīya",
+   "def": "The revenue estimate drawn up for each place and sphere of activity.",
+   "verses": [
+    "KA 2.6.13",
+    "KA 2.6.14"
+   ],
+   "modern": "Budget",
+   "deva": "करणीय"
+  },
+  {
+   "id": "siddha",
+   "iast": "siddha",
+   "def": "Accrued revenue: paid into the treasury, taken by the king, or carried forward and not to be remitted.",
+   "verses": [
+    "KA 2.6.13",
+    "KA 2.6.15"
+   ],
+   "modern": "Revenue earned / receivable recognised",
+   "deva": "सिद्ध"
+  },
+  {
+   "id": "shesha",
+   "iast": "śeṣa",
+   "def": "Outstanding revenue still to be recovered or cleared.",
+   "verses": [
+    "KA 2.6.13",
+    "KA 2.6.16"
+   ],
+   "modern": "Arrears / outstanding receivables",
+   "deva": "शेष"
+  },
+  {
+   "id": "aya",
+   "iast": "āya",
+   "def": "Income: current, outstanding and from other sources.",
+   "verses": [
+    "KA 2.6.13",
+    "KA 2.6.17"
+   ],
+   "modern": "Income",
+   "deva": "आय"
+  },
+  {
+   "id": "vyaya",
+   "iast": "vyaya",
+   "def": "Expenditure: current, fixed-interval payments, and what arises out of each.",
+   "verses": [
+    "KA 2.6.13",
+    "KA 2.6.23"
+   ],
+   "modern": "Expenditure",
+   "deva": "व्यय"
+  },
+  {
+   "id": "nivi",
+   "iast": "nīvī",
+   "def": "The balance left after income and expenditure, either received or carried forward.",
+   "verses": [
+    "KA 2.6.13",
+    "KA 2.6.27"
+   ],
+   "modern": "Closing balance",
+   "deva": "नीवी"
+  },
+  {
+   "id": "nibandhapustaka",
+   "iast": "nibandhapustaka",
+   "def": "The record-books of the records office, holding rates, rules, customs, grants and payments.",
+   "verses": [
+    "KA 2.7.1",
+    "KA 2.7.2"
+   ],
+   "modern": "General ledger and master data",
+   "deva": "निबन्धपुस्तक"
+  },
+  {
+   "id": "karmasamvatsara",
+   "iast": "karmasaṃvatsara",
+   "def": "The works-year of 354 days, ending on the Āṣāḍha full moon.",
+   "verses": [
+    "KA 2.7.6"
+   ],
+   "modern": "Fiscal year",
+   "deva": "कर्मसंवत्सर"
+  },
+  {
+   "id": "adhimasaka",
+   "iast": "adhimāsaka",
+   "def": "The intercalary month, accounted for by a separate bureau.",
+   "verses": [
+    "KA 2.7.8"
+   ],
+   "modern": "Separate period-13 close",
+   "deva": "अधिमासक"
+  },
+  {
+   "id": "karanika",
+   "iast": "kāraṇika",
+   "def": "The accounts officer, who keeps and presents the accounts.",
+   "verses": [
+    "KA 2.7.22"
+   ],
+   "modern": "Accountant",
+   "deva": "कारणिक"
+  },
+  {
+   "id": "karmika",
+   "iast": "kārmika",
+   "def": "The works officer, who carries out the work and holds the actual balance.",
+   "verses": [
+    "KA 2.7.22"
+   ],
+   "modern": "Operations officer / custodian",
+   "deva": "कार्मिक"
+  },
+  {
+   "id": "ahorupa",
+   "iast": "ahorūpa",
+   "def": "The day-to-day accounts each officer must bring in.",
+   "verses": [
+    "KA 2.7.26"
+   ],
+   "modern": "Daily journal",
+   "deva": "अहोरूप"
+  },
+  {
+   "id": "pratibandha",
+   "iast": "pratibandha",
+   "def": "Hindrance: not carrying out a work, not realising its fruit, or not delivering it to the treasury.",
+   "verses": [
+    "KA 2.8.4",
+    "KA 2.8.5"
+   ],
+   "deva": "प्रतिबन्ध"
+  },
+  {
+   "id": "prayoga",
+   "iast": "prayoga",
+   "def": "Lending treasury goods at interest.",
+   "verses": [
+    "KA 2.8.4",
+    "KA 2.8.7"
+   ],
+   "modern": "Misuse of funds",
+   "deva": "प्रयोग"
+  },
+  {
+   "id": "vyavahara",
+   "iast": "vyavahāra",
+   "def": "Trading in state commodities for oneself.",
+   "verses": [
+    "KA 2.8.4",
+    "KA 2.8.8"
+   ],
+   "deva": "व्यवहार"
+  },
+  {
+   "id": "avastara",
+   "iast": "avastāra",
+   "def": "Concealment: treating a due date as not due, or the reverse.",
+   "verses": [
+    "KA 2.8.4",
+    "KA 2.8.10"
+   ],
+   "modern": "Cut-off manipulation",
+   "deva": "अवस्तार"
+  },
+  {
+   "id": "parihapana",
+   "iast": "parihāpaṇa",
+   "def": "Causing loss: lowering fixed revenue or raising sanctioned expenditure.",
+   "verses": [
+    "KA 2.8.4",
+    "KA 2.8.12"
+   ],
+   "deva": "परिहापण"
+  },
+  {
+   "id": "upabhoga",
+   "iast": "upabhoga",
+   "def": "Use of the king's goods by oneself or by others.",
+   "verses": [
+    "KA 2.8.4",
+    "KA 2.8.14"
+   ],
+   "modern": "Personal use of company assets",
+   "deva": "उपभोग"
+  },
+  {
+   "id": "parivartana",
+   "iast": "parivartana",
+   "def": "Interchange: taking the king's goods by substituting other goods.",
+   "verses": [
+    "KA 2.8.4",
+    "KA 2.8.16"
+   ],
+   "modern": "Asset substitution",
+   "deva": "परिवर्तन"
+  },
+  {
+   "id": "apahara",
+   "iast": "apahāra",
+   "def": "Misappropriation: not delivering accrued income, not paying recorded expenses, or denying the balance received.",
+   "verses": [
+    "KA 2.8.4",
+    "KA 2.8.18"
+   ],
+   "modern": "Embezzlement",
+   "deva": "अपहार"
+  },
+  {
+   "id": "nidhayaka",
+   "iast": "nidhāyaka",
+   "def": "The store-keeper.",
+   "verses": [
+    "KA 2.8.22"
+   ],
+   "deva": "निधायक"
+  },
+  {
+   "id": "nibandhaka",
+   "iast": "nibandhaka",
+   "def": "The recorder who writes the entry.",
+   "verses": [
+    "KA 2.8.22"
+   ],
+   "deva": "निबन्धक"
+  },
+  {
+   "id": "pratigrahaka",
+   "iast": "pratigrāhaka",
+   "def": "The receiver of goods or money.",
+   "verses": [
+    "KA 2.8.22"
+   ],
+   "deva": "प्रतिग्राहक"
+  },
+  {
+   "id": "sucaka",
+   "iast": "sūcaka",
+   "def": "An informer who reports embezzlement.",
+   "verses": [
+    "KA 2.8.29"
+   ],
+   "modern": "Whistle-blower",
+   "deva": "सूचक"
+  }
+ ],
+ "roles": [
+  {
+   "id": "sannidhatr",
+   "name": "Director of Stores",
+   "term": "sannidhatr",
+   "ch": [
+    5
+   ],
+   "duties": [
+    {
+     "text": "Builds the treasury, warehouse, granary, forest-produce store, armoury and prison",
+     "verses": [
+      "KA 2.5.1"
+     ]
+    },
+    {
+     "text": "Lays down a permanent reserve on the border against calamity",
+     "verses": [
+      "KA 2.5.4"
+     ]
+    },
+    {
+     "text": "Receives goods through bureaus of experts",
+     "verses": [
+      "KA 2.5.8"
+     ]
+    },
+    {
+     "text": "Accepts only coin certified by the Examiner of Coins",
+     "verses": [
+      "KA 2.5.10"
+     ]
+    },
+    {
+     "text": "Accepts only clean, full and new grain",
+     "verses": [
+      "KA 2.5.13"
+     ]
+    },
+    {
+     "text": "Knows receipts, expenditure and balance even a hundred years back",
+     "verses": [
+      "KA 2.5.22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "samahartr",
+   "name": "Administrator",
+   "term": "samahartr",
+   "ch": [
+    6
+   ],
+   "duties": [
+    {
+     "text": "Attends to the seven sources of revenue",
+     "verses": [
+      "KA 2.6.1"
+     ]
+    },
+    {
+     "text": "Keeps the estimate, accrued and outstanding revenue, income, expenditure and balance",
+     "verses": [
+      "KA 2.6.13"
+     ]
+    },
+    {
+     "text": "Raises income, cuts expenditure and remedies the opposite",
+     "verses": [
+      "KA 2.6.28"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "akshapataladhyaksha",
+   "name": "Superintendent of Records and Audit",
+   "term": "akshapataladhyaksha",
+   "ch": [
+    7
+   ],
+   "duties": [
+    {
+     "text": "Builds the records office with separate halls for record-books",
+     "verses": [
+      "KA 2.7.1"
+     ]
+    },
+    {
+     "text": "Has every department's rates, rules and payments entered in the record-books",
+     "verses": [
+      "KA 2.7.2"
+     ]
+    },
+    {
+     "text": "Issues each department its written estimate, dues and audit date",
+     "verses": [
+      "KA 2.7.3"
+     ]
+    },
+    {
+     "text": "Fixes the 354-day works-year and a separate bureau for the intercalary month",
+     "verses": [
+      "KA 2.7.6",
+      "KA 2.7.8"
+     ]
+    },
+    {
+     "text": "Receives the year's accounts and balances and checks them item by item",
+     "verses": [
+      "KA 2.7.17",
+      "KA 2.7.31",
+      "KA 2.7.33"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "karanika",
+   "name": "Accounts officer",
+   "term": "karanika",
+   "ch": [
+    7
+   ],
+   "duties": [
+    {
+     "text": "Keeps the accounts and must be ready for audit when the works officer arrives",
+     "verses": [
+      "KA 2.7.22"
+     ]
+    },
+    {
+     "text": "Brings in the day-to-day accounts",
+     "verses": [
+      "KA 2.7.26"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "karmika",
+   "name": "Works officer",
+   "term": "karmika",
+   "ch": [
+    7
+   ],
+   "duties": [
+    {
+     "text": "Carries out the work and presents the actual balance at audit",
+     "verses": [
+      "KA 2.7.17",
+      "KA 2.7.22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rupadarshaka",
+   "name": "Examiner of Coins",
+   "term": "rupadarshaka",
+   "ch": [
+    5
+   ],
+   "duties": [
+    {
+     "text": "Certifies coin as genuine before the stores accept it",
+     "verses": [
+      "KA 2.5.10"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nidhayaka",
+   "name": "Store-keeper",
+   "term": "nidhayaka",
+   "ch": [
+    8
+   ],
+   "duties": [
+    {
+     "text": "Questioned separately when embezzlement is suspected",
+     "verses": [
+      "KA 2.8.22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nibandhaka",
+   "name": "Recorder",
+   "term": "nibandhaka",
+   "ch": [
+    8
+   ],
+   "duties": [
+    {
+     "text": "Questioned separately when embezzlement is suspected",
+     "verses": [
+      "KA 2.8.22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pratigrahaka",
+   "name": "Receiver",
+   "term": "pratigrahaka",
+   "ch": [
+    8
+   ],
+   "duties": [
+    {
+     "text": "Questioned separately when embezzlement is suspected",
+     "verses": [
+      "KA 2.8.22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sucaka",
+   "name": "Informer",
+   "term": "sucaka",
+   "ch": [
+    8
+   ],
+   "duties": [
+    {
+     "text": "Reports embezzlement; rewarded with a share if it is proved",
+     "verses": [
+      "KA 2.8.29"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raja",
+   "name": "King",
+   "ch": [
+    7,
+    8
+   ],
+   "duties": [
+    {
+     "text": "Forgives minor offences and honours officers who bring great benefit",
+     "verses": [
+      "KA 2.7.41"
+     ]
+    },
+    {
+     "text": "Treated here as the authority behind the inquiry into embezzlement; the text says only 'he'",
+     "verses": [
+      "KA 2.8.22"
+     ],
+     "reading": true
+    }
+   ]
+  }
+ ],
+ "records": [
+  {
+   "id": "karaniya",
+   "name": "Revenue estimate",
+   "term": "karaniya",
+   "keeper": "samahartr",
+   "closes": "yearly",
+   "fields": [
+    "place",
+    "sphere of activity",
+    "corpus of income",
+    "receipts",
+    "total of revenue items",
+    "grand total"
+   ],
+   "verses": [
+    "KA 2.6.14"
+   ]
+  },
+  {
+   "id": "nibandhapustaka",
+   "name": "Record-books",
+   "term": "nibandhapustaka",
+   "keeper": "akshapataladhyaksha",
+   "closes": "yearly, at the Āṣāḍha full moon",
+   "fields": [
+    "departments: number, activity, total income",
+    "factories: materials, gains and losses, expenses, wages, labour",
+    "goods: price, quality, weight, measure, container",
+    "laws, transactions, customs and rules of regions, villages, castes, families, corporations",
+    "grants, lands and wages to royal servants",
+    "receipts of the king, queens and sons",
+    "payments in peace and war"
+   ],
+   "verses": [
+    "KA 2.7.2"
+   ]
+  },
+  {
+   "id": "nibandha",
+   "name": "Written statement to departments",
+   "keeper": "akshapataladhyaksha",
+   "closes": "yearly",
+   "fields": [
+    "estimate",
+    "accrued revenue",
+    "outstanding revenue",
+    "income",
+    "expenditure",
+    "balance",
+    "audit date",
+    "sphere of activity",
+    "customs and rules"
+   ],
+   "verses": [
+    "KA 2.7.3"
+   ]
+  },
+  {
+   "id": "ahorupa",
+   "name": "Day-to-day accounts",
+   "term": "ahorupa",
+   "keeper": "karanika",
+   "closes": "daily, brought in within a month",
+   "fields": [
+    "period",
+    "place",
+    "time",
+    "head of income",
+    "source",
+    "brought forward",
+    "quantity",
+    "payer",
+    "person causing payment",
+    "recorder",
+    "receiver"
+   ],
+   "verses": [
+    "KA 2.7.26",
+    "KA 2.7.31"
+   ]
+  },
+  {
+   "id": "nivi",
+   "name": "Balance",
+   "term": "nivi",
+   "keeper": "karmika",
+   "closes": "yearly, sealed and delivered at audit",
+   "fields": [
+    "period",
+    "place",
+    "time",
+    "head",
+    "brought forward",
+    "article",
+    "characteristics",
+    "amount",
+    "container",
+    "guard"
+   ],
+   "verses": [
+    "KA 2.7.17",
+    "KA 2.7.33"
+   ]
+  }
+ ],
+ "processes": [
+  {
+   "id": "p5-receive",
+   "ch": 5,
+   "name": "Receiving goods into the stores",
+   "start": "Goods or coin arrive at the stores",
+   "end": "Goods stored; receipts and balance on record",
+   "steps": [
+    {
+     "n": 1,
+     "action": "Experts examine gems, valuables and forest produce",
+     "role": "sannidhatr",
+     "verses": [
+      "KA 2.5.8"
+     ]
+    },
+    {
+     "n": 2,
+     "action": "Examiner of Coins certifies the coin",
+     "role": "rupadarshaka",
+     "verses": [
+      "KA 2.5.10"
+     ]
+    },
+    {
+     "n": 3,
+     "action": "Counterfeit coin is cut and the bringer fined",
+     "role": "sannidhatr",
+     "verses": [
+      "KA 2.5.11",
+      "KA 2.5.12"
+     ]
+    },
+    {
+     "n": 4,
+     "action": "Grain is checked: clean, full in measure and new",
+     "role": "sannidhatr",
+     "verses": [
+      "KA 2.5.13",
+      "KA 2.5.15"
+     ]
+    },
+    {
+     "n": 5,
+     "action": "Accepted goods go to their store: treasury, warehouse, granary, forest-produce store or armoury",
+     "role": "sannidhatr",
+     "verses": [
+      "KA 2.5.1"
+     ],
+     "reading": true
+    },
+    {
+     "n": 6,
+     "action": "Receipts, expenditure and balance are kept so they can be answered years later",
+     "role": "sannidhatr",
+     "verses": [
+      "KA 2.5.22"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6-revenue",
+   "ch": 6,
+   "name": "Setting up the revenue",
+   "start": "The works-year begins",
+   "end": "Balance fixed and carried forward",
+   "steps": [
+    {
+     "n": 1,
+     "action": "Survey the seven sources: fort, country, mines, irrigation works, forests, herds, trade-routes",
+     "role": "samahartr",
+     "verses": [
+      "KA 2.6.1"
+     ]
+    },
+    {
+     "n": 2,
+     "action": "Classify income by source and by head",
+     "role": "samahartr",
+     "verses": [
+      "KA 2.6.9",
+      "KA 2.6.10"
+     ]
+    },
+    {
+     "n": 3,
+     "action": "Fix the body of expenditure",
+     "role": "samahartr",
+     "verses": [
+      "KA 2.6.11"
+     ]
+    },
+    {
+     "n": 4,
+     "action": "Draw up the revenue estimate for each place and activity",
+     "role": "samahartr",
+     "record": "karaniya",
+     "verses": [
+      "KA 2.6.14"
+     ]
+    },
+    {
+     "n": 5,
+     "action": "Track accrued and outstanding revenue",
+     "role": "samahartr",
+     "verses": [
+      "KA 2.6.15",
+      "KA 2.6.16"
+     ]
+    },
+    {
+     "n": 6,
+     "action": "Strike the balance, received or carried forward",
+     "role": "samahartr",
+     "record": "nivi",
+     "verses": [
+      "KA 2.6.27"
+     ]
+    },
+    {
+     "n": 7,
+     "action": "Raise income, cut expenditure, remedy the opposite",
+     "role": "samahartr",
+     "verses": [
+      "KA 2.6.28"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7-audit",
+   "ch": 7,
+   "name": "The yearly audit",
+   "start": "Works-year closes at the Āṣāḍha full moon",
+   "end": "Balances in the treasury; shortfalls fined",
+   "steps": [
+    {
+     "n": 1,
+     "action": "Enter rates, rules, customs and grants in the record-books",
+     "role": "akshapataladhyaksha",
+     "record": "nibandhapustaka",
+     "verses": [
+      "KA 2.7.2"
+     ]
+    },
+    {
+     "n": 2,
+     "action": "Issue each department its written estimate, dues and audit date",
+     "role": "akshapataladhyaksha",
+     "record": "nibandha",
+     "verses": [
+      "KA 2.7.3"
+     ]
+    },
+    {
+     "n": 3,
+     "action": "Keep the day-to-day accounts",
+     "role": "karanika",
+     "record": "ahorupa",
+     "verses": [
+      "KA 2.7.26"
+     ]
+    },
+    {
+     "n": 4,
+     "action": "Arrive at the Āṣāḍha full moon with sealed books and sealed balances",
+     "role": "karmika",
+     "record": "nivi",
+     "verses": [
+      "KA 2.7.16",
+      "KA 2.7.17"
+     ]
+    },
+    {
+     "n": 5,
+     "action": "Hold the officers in one place, not allowed to talk to each other",
+     "role": "akshapataladhyaksha",
+     "verses": [
+      "KA 2.7.17"
+     ]
+    },
+    {
+     "n": 6,
+     "action": "Hear the totals and send the balance to the treasury",
+     "role": "akshapataladhyaksha",
+     "verses": [
+      "KA 2.7.18"
+     ]
+    },
+    {
+     "n": 7,
+     "action": "Receive the balance into the treasury",
+     "role": "sannidhatr",
+     "verses": [
+      "KA 2.7.18"
+     ],
+     "reading": true
+    },
+    {
+     "n": 8,
+     "action": "Check income, expenditure and balance, item by item and period by period",
+     "role": "akshapataladhyaksha",
+     "verses": [
+      "KA 2.7.30",
+      "KA 2.7.31",
+      "KA 2.7.32",
+      "KA 2.7.33"
+     ]
+    },
+    {
+     "n": 9,
+     "action": "Fine discrepancies and false statements",
+     "role": "akshapataladhyaksha",
+     "verses": [
+      "KA 2.7.19",
+      "KA 2.7.25"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p8-inquiry",
+   "ch": 8,
+   "name": "Recovering embezzled revenue",
+   "start": "A loss to the treasury is suspected",
+   "end": "Loss recovered; those wronged compensated",
+   "steps": [
+    {
+     "n": 1,
+     "action": "Look to the treasury first",
+     "role": "raja",
+     "verses": [
+      "KA 2.8.1",
+      "KA 2.8.2"
+     ],
+     "reading": true
+    },
+    {
+     "n": 2,
+     "action": "Match the loss to one of the forty ways of embezzlement",
+     "role": "raja",
+     "verses": [
+      "KA 2.8.20",
+      "KA 2.8.21"
+     ],
+     "reading": true
+    },
+    {
+     "n": 3,
+     "action": "Question each person in the chain separately",
+     "role": "raja",
+     "verses": [
+      "KA 2.8.22"
+     ],
+     "reading": true
+    },
+    {
+     "n": 4,
+     "action": "Store-keeper answers alone; a false answer earns the officer's fine",
+     "role": "nidhayaka",
+     "verses": [
+      "KA 2.8.22",
+      "KA 2.8.23"
+     ]
+    },
+    {
+     "n": 5,
+     "action": "Recorder answers alone",
+     "role": "nibandhaka",
+     "verses": [
+      "KA 2.8.22",
+      "KA 2.8.23"
+     ]
+    },
+    {
+     "n": 6,
+     "action": "Receiver answers alone",
+     "role": "pratigrahaka",
+     "verses": [
+      "KA 2.8.22",
+      "KA 2.8.23"
+     ]
+    },
+    {
+     "n": 7,
+     "action": "Proclaim the inquiry and compensate those wronged",
+     "role": "raja",
+     "verses": [
+      "KA 2.8.24",
+      "KA 2.8.25"
+     ],
+     "reading": true
+    },
+    {
+     "n": 8,
+     "action": "Informer reports and is rewarded if it is proved",
+     "role": "sucaka",
+     "verses": [
+      "KA 2.8.29"
+     ]
+    },
+    {
+     "n": 9,
+     "action": "Hold the officer liable for all charges once one is proved",
+     "role": "raja",
+     "verses": [
+      "KA 2.8.26",
+      "KA 2.8.28"
+     ],
+     "reading": true
+    }
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "id": "R-5-01",
+   "ch": 5,
+   "statement": "Accept only coin the Examiner of Coins certifies as genuine",
+   "type": "require",
+   "verses": [
+    "KA 2.5.10"
+   ]
+  },
+  {
+   "id": "R-5-02",
+   "ch": 5,
+   "statement": "Cut counterfeit coin",
+   "type": "require",
+   "verses": [
+    "KA 2.5.11"
+   ]
+  },
+  {
+   "id": "R-5-03",
+   "ch": 5,
+   "statement": "Whoever brings counterfeit coin is fined",
+   "type": "penalise",
+   "penalty": "Lowest fine for violence",
+   "verses": [
+    "KA 2.5.12"
+   ]
+  },
+  {
+   "id": "R-5-04",
+   "ch": 5,
+   "statement": "Accept only clean, full and new grain; the same for goods, forest produce and weapons",
+   "type": "require",
+   "verses": [
+    "KA 2.5.13",
+    "KA 2.5.15"
+   ]
+  },
+  {
+   "id": "R-5-05",
+   "ch": 5,
+   "statement": "Bringing in grain of the wrong kind is fined",
+   "type": "penalise",
+   "penalty": "Double the price",
+   "verses": [
+    "KA 2.5.14"
+   ]
+  },
+  {
+   "id": "R-5-06",
+   "ch": 5,
+   "statement": "Fraud when receiving goods is punished by value of the goods",
+   "type": "penalise",
+   "penalty": "Gems: highest fine for violence; high value: middle fine; small value and forest produce: make good plus an equal fine",
+   "verses": [
+    "KA 2.5.9"
+   ]
+  },
+  {
+   "id": "R-5-07",
+   "ch": 5,
+   "statement": "Defalcation by officers, subordinates and servants in any department",
+   "type": "penalise",
+   "penalty": "Lowest, middle and highest fines, then death, as the amount rises from one to four paṇas",
+   "verses": [
+    "KA 2.5.16"
+   ]
+  },
+  {
+   "id": "R-5-08",
+   "ch": 5,
+   "statement": "The officer in charge of the treasury who robs it",
+   "type": "penalise",
+   "penalty": "Execution (Kangle); whipping (Shamasastry)",
+   "verses": [
+    "KA 2.5.17"
+   ]
+  },
+  {
+   "id": "R-5-09",
+   "ch": 5,
+   "statement": "Those who help them",
+   "type": "penalise",
+   "penalty": "Half the fines",
+   "verses": [
+    "KA 2.5.18"
+   ]
+  },
+  {
+   "id": "R-5-10",
+   "ch": 5,
+   "statement": "Those who were not aware",
+   "type": "penalise",
+   "penalty": "Reproof only",
+   "verses": [
+    "KA 2.5.19"
+   ]
+  },
+  {
+   "id": "R-5-11",
+   "ch": 5,
+   "statement": "Thieves who break open the treasury",
+   "type": "penalise",
+   "penalty": "Death by torture",
+   "verses": [
+    "KA 2.5.20"
+   ]
+  },
+  {
+   "id": "R-6-01",
+   "ch": 6,
+   "statement": "The Administrator must raise income, cut expenditure and remedy the opposite",
+   "type": "require",
+   "verses": [
+    "KA 2.6.28"
+   ]
+  },
+  {
+   "id": "R-7-01",
+   "ch": 7,
+   "statement": "Match each officer to the class of work; put on revenue work an officer the king could punish without regret",
+   "type": "require",
+   "verses": [
+    "KA 2.7.4"
+   ]
+  },
+  {
+   "id": "R-7-02",
+   "ch": 7,
+   "statement": "Co-receivers, sureties, dependants and family bear a loss in the officer's work",
+   "type": "penalise",
+   "penalty": "They make good the loss",
+   "verses": [
+    "KA 2.7.5"
+   ]
+  },
+  {
+   "id": "R-7-03",
+   "ch": 7,
+   "statement": "The works-year is 354 days, ending at the Āṣāḍha full moon, with a separate bureau for the intercalary month",
+   "type": "require",
+   "verses": [
+    "KA 2.7.6",
+    "KA 2.7.7",
+    "KA 2.7.8"
+   ]
+  },
+  {
+   "id": "R-7-04",
+   "ch": 7,
+   "statement": "Fines for loss of revenue follow the offence (Kautilya's view against four other schools)",
+   "type": "penalise",
+   "penalty": "In conformity with the offence",
+   "verses": [
+    "KA 2.7.15"
+   ]
+  },
+  {
+   "id": "R-7-05",
+   "ch": 7,
+   "statement": "Accounts come in on the Āṣāḍha full moon",
+   "type": "require",
+   "verses": [
+    "KA 2.7.16"
+   ]
+  },
+  {
+   "id": "R-7-06",
+   "ch": 7,
+   "statement": "Officers presenting accounts are held apart and not allowed to talk",
+   "type": "require",
+   "verses": [
+    "KA 2.7.17"
+   ]
+  },
+  {
+   "id": "R-7-07",
+   "ch": 7,
+   "statement": "A discrepancy between the balance and the books is charged to the superintendent",
+   "type": "penalise",
+   "penalty": "Eight times the discrepancy (Kangle); Shamasastry reads a reward of eight times for an increase",
+   "verses": [
+    "KA 2.7.19"
+   ]
+  },
+  {
+   "id": "R-7-08",
+   "ch": 7,
+   "statement": "Coming late, or without books or balance",
+   "type": "penalise",
+   "penalty": "One-tenth of the amount due (Kangle); ten times (Shamasastry)",
+   "verses": [
+    "KA 2.7.21"
+   ]
+  },
+  {
+   "id": "R-7-09",
+   "ch": 7,
+   "statement": "Accounts officer not ready when the works officer arrives",
+   "type": "penalise",
+   "penalty": "Lowest fine for violence",
+   "verses": [
+    "KA 2.7.22"
+   ]
+  },
+  {
+   "id": "R-7-10",
+   "ch": 7,
+   "statement": "Works officer not ready",
+   "type": "penalise",
+   "penalty": "Double",
+   "verses": [
+    "KA 2.7.23"
+   ]
+  },
+  {
+   "id": "R-7-11",
+   "ch": 7,
+   "statement": "A high officer who contradicts himself or speaks falsely",
+   "type": "penalise",
+   "penalty": "Highest fine for violence",
+   "verses": [
+    "KA 2.7.25"
+   ]
+  },
+  {
+   "id": "R-7-12",
+   "ch": 7,
+   "statement": "Day-to-day accounts more than a month late",
+   "type": "penalise",
+   "penalty": "200 paṇas, rising by 200 each further month",
+   "verses": [
+    "KA 2.7.26",
+    "KA 2.7.27"
+   ]
+  },
+  {
+   "id": "R-7-13",
+   "ch": 7,
+   "statement": "Check accounts by day, five days, fortnight, month, four months and year",
+   "type": "require",
+   "verses": [
+    "KA 2.7.30"
+   ]
+  },
+  {
+   "id": "R-7-14",
+   "ch": 7,
+   "statement": "Accounts officer who disregards an order or alters income and expenditure against the written order",
+   "type": "penalise",
+   "penalty": "Lowest fine for violence",
+   "verses": [
+    "KA 2.7.34"
+   ]
+  },
+  {
+   "id": "R-7-15",
+   "ch": 7,
+   "statement": "An entry made out of order, illegibly or twice",
+   "type": "penalise",
+   "penalty": "Twelve paṇas",
+   "verses": [
+    "KA 2.7.35"
+   ]
+  },
+  {
+   "id": "R-7-16",
+   "ch": 7,
+   "statement": "The same done to the balance",
+   "type": "penalise",
+   "penalty": "Double that",
+   "verses": [
+    "KA 2.7.36"
+   ]
+  },
+  {
+   "id": "R-7-17",
+   "ch": 7,
+   "statement": "Swallowing (pocketing) the balance",
+   "type": "penalise",
+   "penalty": "Eight-fold",
+   "verses": [
+    "KA 2.7.37"
+   ]
+  },
+  {
+   "id": "R-7-18",
+   "ch": 7,
+   "statement": "Destroying the balance",
+   "type": "penalise",
+   "penalty": "One-fifth and restitution (Kangle); five times and restitution (Shamasastry)",
+   "verses": [
+    "KA 2.7.38"
+   ]
+  },
+  {
+   "id": "R-7-19",
+   "ch": 7,
+   "statement": "A false statement in the accounts",
+   "type": "penalise",
+   "penalty": "The punishment for theft",
+   "verses": [
+    "KA 2.7.39"
+   ]
+  },
+  {
+   "id": "R-7-20",
+   "ch": 7,
+   "statement": "Admitting it later, or a forgotten item brought in later",
+   "type": "penalise",
+   "penalty": "Double",
+   "verses": [
+    "KA 2.7.40"
+   ]
+  },
+  {
+   "id": "R-7-21",
+   "ch": 7,
+   "statement": "The king may overlook minor offences and should honour officers who bring great benefit",
+   "type": "permit",
+   "verses": [
+    "KA 2.7.41"
+   ]
+  },
+  {
+   "id": "R-8-01",
+   "ch": 8,
+   "statement": "Hindrance: not carrying out, realising or delivering a work",
+   "type": "penalise",
+   "penalty": "One-tenth of the amount (Kangle); ten times (Shamasastry)",
+   "verses": [
+    "KA 2.8.5",
+    "KA 2.8.6"
+   ]
+  },
+  {
+   "id": "R-8-02",
+   "ch": 8,
+   "statement": "Lending treasury goods at interest, or trading in state goods",
+   "type": "penalise",
+   "penalty": "Double the profit",
+   "verses": [
+    "KA 2.8.7",
+    "KA 2.8.8",
+    "KA 2.8.9"
+   ]
+  },
+  {
+   "id": "R-8-03",
+   "ch": 8,
+   "statement": "Concealment: shifting due dates",
+   "type": "penalise",
+   "penalty": "One-fifth (Kangle); ten times (Shamasastry)",
+   "verses": [
+    "KA 2.8.10",
+    "KA 2.8.11"
+   ]
+  },
+  {
+   "id": "R-8-04",
+   "ch": 8,
+   "statement": "Causing loss: lowering fixed revenue or raising sanctioned expenditure",
+   "type": "penalise",
+   "penalty": "Four times the loss",
+   "verses": [
+    "KA 2.8.12",
+    "KA 2.8.13"
+   ]
+  },
+  {
+   "id": "R-8-05",
+   "ch": 8,
+   "statement": "Use of the king's goods",
+   "type": "penalise",
+   "penalty": "Gems: execution; high value: middle fine; small value and forest produce: make good plus an equal fine",
+   "verses": [
+    "KA 2.8.14",
+    "KA 2.8.15"
+   ]
+  },
+  {
+   "id": "R-8-06",
+   "ch": 8,
+   "statement": "Interchange of the king's goods",
+   "type": "penalise",
+   "penalty": "As for use",
+   "verses": [
+    "KA 2.8.16",
+    "KA 2.8.17"
+   ]
+  },
+  {
+   "id": "R-8-07",
+   "ch": 8,
+   "statement": "Misappropriation: income not delivered, expenses not paid, balance denied",
+   "type": "penalise",
+   "penalty": "Twelve times the amount",
+   "verses": [
+    "KA 2.8.18",
+    "KA 2.8.19"
+   ]
+  },
+  {
+   "id": "R-8-08",
+   "ch": 8,
+   "statement": "A false answer by anyone questioned",
+   "type": "penalise",
+   "penalty": "The same fine as the officer",
+   "verses": [
+    "KA 2.8.22",
+    "KA 2.8.23"
+   ]
+  },
+  {
+   "id": "R-8-09",
+   "ch": 8,
+   "statement": "Proclaim the inquiry and compensate those wronged for their loss",
+   "type": "require",
+   "verses": [
+    "KA 2.8.24",
+    "KA 2.8.25"
+   ]
+  },
+  {
+   "id": "R-8-10",
+   "ch": 8,
+   "statement": "Proved guilty on one of many denied charges",
+   "type": "penalise",
+   "penalty": "Liable for all",
+   "verses": [
+    "KA 2.8.26"
+   ]
+  },
+  {
+   "id": "R-8-11",
+   "ch": 8,
+   "statement": "Partly admitted charges are all tried",
+   "type": "require",
+   "verses": [
+    "KA 2.8.27"
+   ]
+  },
+  {
+   "id": "R-8-12",
+   "ch": 8,
+   "statement": "Proved guilty for part of a large sum",
+   "type": "penalise",
+   "penalty": "Liable for the whole",
+   "verses": [
+    "KA 2.8.28"
+   ]
+  },
+  {
+   "id": "R-8-13",
+   "ch": 8,
+   "statement": "An informer, protected against reprisal, is rewarded if the charge is proved",
+   "type": "permit",
+   "penalty": "One-sixth of the amount; one-twelfth if a state servant",
+   "verses": [
+    "KA 2.8.29"
+   ]
+  },
+  {
+   "id": "R-8-14",
+   "ch": 8,
+   "statement": "An informer who fails to prove the charge",
+   "type": "penalise",
+   "penalty": "Corporal or monetary punishment, no favour",
+   "verses": [
+    "KA 2.8.31"
+   ]
+  },
+  {
+   "id": "R-8-15",
+   "ch": 8,
+   "statement": "An informer who drops the case at the accused's instigation",
+   "type": "penalise",
+   "penalty": "Death",
+   "verses": [
+    "KA 2.8.32"
+   ]
+  }
+ ],
+ "frauds": [
+  {
+   "n": 1,
+   "iast": "pūrvaṃ siddhaṃ paścād avatāritam",
+   "desc": "Revenue that fell due first is realised later",
+   "category": "Collecting revenue",
+   "stage": "collected",
+   "effect": "delay",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 2,
+   "iast": "paścāt siddhaṃ pūrvam avatāritam",
+   "desc": "Revenue that fell due later is realised first",
+   "category": "Collecting revenue",
+   "stage": "collected",
+   "effect": "delay",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 3,
+   "iast": "sādhyaṃ na siddham",
+   "desc": "What should be collected is not collected",
+   "category": "Collecting revenue",
+   "stage": "collected",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 4,
+   "iast": "asādhyaṃ siddham",
+   "desc": "What should not be collected is collected",
+   "category": "Collecting revenue",
+   "stage": "collected",
+   "effect": "inflate",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 5,
+   "iast": "siddham asiddhaṃ kṛtam",
+   "desc": "What was collected is shown as not collected",
+   "category": "Collecting revenue",
+   "stage": "collected",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 6,
+   "iast": "asiddhaṃ siddhaṃ kṛtam",
+   "desc": "What was not collected is shown as collected",
+   "category": "Collecting revenue",
+   "stage": "collected",
+   "effect": "fictitious",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 7,
+   "iast": "alpasiddhaṃ bahu kṛtam",
+   "desc": "A small collection is shown as large",
+   "category": "Collecting revenue",
+   "stage": "collected",
+   "effect": "inflate",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 8,
+   "iast": "bahusiddham alpaṃ kṛtam",
+   "desc": "A large collection is shown as small",
+   "category": "Collecting revenue",
+   "stage": "collected",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 9,
+   "iast": "anyat siddham anyat kṛtam",
+   "desc": "One thing is collected, another is recorded",
+   "category": "Collecting revenue",
+   "stage": "collected",
+   "effect": "substitute",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 10,
+   "iast": "anyataḥ siddham anyataḥ kṛtam",
+   "desc": "Collected from one source, recorded as from another",
+   "category": "Collecting revenue",
+   "stage": "collected",
+   "effect": "substitute",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 11,
+   "iast": "deyaṃ na dattam",
+   "desc": "What should be paid is not paid",
+   "category": "Making payments",
+   "stage": "recorded",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 12,
+   "iast": "adeyaṃ dattam",
+   "desc": "What should not be paid is paid",
+   "category": "Making payments",
+   "stage": "recorded",
+   "effect": "fictitious",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 13,
+   "iast": "kāle na dattam",
+   "desc": "Payment is not made on time",
+   "category": "Making payments",
+   "stage": "recorded",
+   "effect": "delay",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 14,
+   "iast": "akāle dattam",
+   "desc": "Payment is made out of time",
+   "category": "Making payments",
+   "stage": "recorded",
+   "effect": "delay",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 15,
+   "iast": "alpaṃ dattaṃ bahu kṛtam",
+   "desc": "A small payment is shown as large",
+   "category": "Making payments",
+   "stage": "recorded",
+   "effect": "inflate",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 16,
+   "iast": "bahu dattam alpaṃ kṛtam",
+   "desc": "A large payment is shown as small",
+   "category": "Making payments",
+   "stage": "recorded",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 17,
+   "iast": "anyad dattam anyat kṛtam",
+   "desc": "One thing is paid, another is recorded as paid",
+   "category": "Making payments",
+   "stage": "recorded",
+   "effect": "substitute",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 18,
+   "iast": "anyato dattam anyataḥ kṛtam",
+   "desc": "Paid to one person, recorded as paid to another",
+   "category": "Making payments",
+   "stage": "recorded",
+   "effect": "substitute",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 19,
+   "iast": "praviṣṭam apraviṣṭaṃ kṛtam",
+   "desc": "What was delivered into the treasury is shown as not delivered",
+   "category": "Treasury and stores",
+   "stage": "stored",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 20,
+   "iast": "apraviṣṭaṃ praviṣṭaṃ kṛtam",
+   "desc": "What was not delivered is shown as delivered",
+   "category": "Treasury and stores",
+   "stage": "stored",
+   "effect": "fictitious",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 21,
+   "iast": "kupyam adattamūlyaṃ praviṣṭam",
+   "desc": "Forest produce enters the stores though its price was never paid",
+   "category": "Treasury and stores",
+   "stage": "stored",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 22,
+   "iast": "dattamūlyaṃ na praviṣṭam",
+   "desc": "Its price is paid but it never enters the stores",
+   "category": "Treasury and stores",
+   "stage": "stored",
+   "effect": "fictitious",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 23,
+   "iast": "saṃkṣepo vikṣepaḥ kṛtaḥ",
+   "desc": "Goods held together are shown as dispersed",
+   "category": "Market dealings",
+   "stage": "collected",
+   "effect": "substitute",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 24,
+   "iast": "vikṣepaḥ saṃkṣepo vā",
+   "desc": "Dispersed goods are shown as held together",
+   "category": "Market dealings",
+   "stage": "collected",
+   "effect": "substitute",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 25,
+   "iast": "mahārgham alpārgheṇa parivartitam",
+   "desc": "A high-value article is exchanged for a low-value one",
+   "category": "Market dealings",
+   "stage": "collected",
+   "effect": "substitute",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 26,
+   "iast": "alpārghaṃ mahārgheṇa vā",
+   "desc": "A low-value article is exchanged for a high-value one",
+   "category": "Market dealings",
+   "stage": "collected",
+   "effect": "substitute",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 27,
+   "iast": "samāropito 'rghaḥ",
+   "desc": "The price is raised",
+   "category": "Market dealings",
+   "stage": "collected",
+   "effect": "inflate",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 28,
+   "iast": "pratyavaropito vā",
+   "desc": "The price is lowered",
+   "category": "Market dealings",
+   "stage": "collected",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 29,
+   "iast": "saṃvatsaro māsaviṣamaḥ kṛtaḥ",
+   "desc": "The year is made to disagree with its months (an intercalary month ignored)",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "delay",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 30,
+   "iast": "māso divasaviṣamo vā",
+   "desc": "The month is made to disagree with its days",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "delay",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 31,
+   "iast": "samāgamaviṣamaḥ",
+   "desc": "False account of the source",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "substitute",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 32,
+   "iast": "mukhaviṣamaḥ",
+   "desc": "False account of the head of income or expenditure",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "substitute",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 33,
+   "iast": "kārmikaviṣamaḥ",
+   "desc": "False account of the workmen: their number or wages",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "inflate",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 34,
+   "iast": "nirvartanaviṣamaḥ",
+   "desc": "False account of the work done",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "inflate",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 35,
+   "iast": "piṇḍaviṣamaḥ",
+   "desc": "False sum-total",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 36,
+   "iast": "varṇaviṣamaḥ",
+   "desc": "False account of quality",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "substitute",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 37,
+   "iast": "arghaviṣamaḥ",
+   "desc": "False price",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "inflate",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 38,
+   "iast": "mānaviṣamaḥ",
+   "desc": "False weighing",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 39,
+   "iast": "māpanaviṣamaḥ",
+   "desc": "False measuring",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  },
+  {
+   "n": 40,
+   "iast": "bhājanaviṣamaḥ",
+   "desc": "False container vessels",
+   "category": "Works and wages",
+   "stage": "recorded",
+   "effect": "short",
+   "verses": [
+    "KA 2.8.21"
+   ],
+   "reading": true
+  }
+ ],
+ "controls": [
+  {
+   "id": "C-01",
+   "name": "Experts examine goods on receipt",
+   "type": "prevent",
+   "owner": "sannidhatr",
+   "stage": "stored",
+   "coso": "Control activities",
+   "catches": [
+    21,
+    22,
+    25,
+    26
+   ],
+   "verses": [
+    "KA 2.5.8",
+    "KA 2.5.13"
+   ],
+   "modern": "Goods-received inspection",
+   "reading": true
+  },
+  {
+   "id": "C-02",
+   "name": "Coin certified by the Examiner of Coins",
+   "type": "prevent",
+   "owner": "rupadarshaka",
+   "stage": "stored",
+   "coso": "Control activities",
+   "catches": [
+    9
+   ],
+   "verses": [
+    "KA 2.5.10",
+    "KA 2.5.11"
+   ],
+   "modern": "Cash and assay verification",
+   "reading": true
+  },
+  {
+   "id": "C-03",
+   "name": "Stores record that answers for years back",
+   "type": "detect",
+   "owner": "sannidhatr",
+   "stage": "stored",
+   "coso": "Information and communication",
+   "catches": [
+    19,
+    20
+   ],
+   "verses": [
+    "KA 2.5.22"
+   ],
+   "modern": "Perpetual inventory ledger",
+   "reading": true
+  },
+  {
+   "id": "C-04",
+   "name": "Revenue estimate for every place and activity",
+   "type": "detect",
+   "owner": "samahartr",
+   "stage": "recorded",
+   "coso": "Control activities",
+   "catches": [
+    3,
+    5,
+    8,
+    28,
+    35
+   ],
+   "verses": [
+    "KA 2.6.14",
+    "KA 2.7.3"
+   ],
+   "modern": "Budget-to-actual variance review",
+   "reading": true
+  },
+  {
+   "id": "C-05",
+   "name": "Record-books of rates, rules and grants",
+   "type": "detect",
+   "owner": "akshapataladhyaksha",
+   "stage": "recorded",
+   "coso": "Information and communication",
+   "catches": [
+    10,
+    12,
+    31,
+    32,
+    37
+   ],
+   "verses": [
+    "KA 2.7.2"
+   ],
+   "modern": "Master data and chart of accounts",
+   "reading": true
+  },
+  {
+   "id": "C-06",
+   "name": "Fixed works-year with a separate intercalary bureau",
+   "type": "prevent",
+   "owner": "akshapataladhyaksha",
+   "stage": "recorded",
+   "coso": "Control activities",
+   "catches": [
+    29,
+    30
+   ],
+   "verses": [
+    "KA 2.7.6",
+    "KA 2.7.7",
+    "KA 2.7.8"
+   ],
+   "modern": "Fixed fiscal calendar and period close",
+   "reading": true
+  },
+  {
+   "id": "C-07",
+   "name": "Sealed books, sealed balances, officers held apart",
+   "type": "prevent",
+   "owner": "akshapataladhyaksha",
+   "stage": "reviewed",
+   "coso": "Control activities",
+   "catches": [
+    5,
+    6,
+    19,
+    20
+   ],
+   "verses": [
+    "KA 2.7.17"
+   ],
+   "modern": "Segregation of duties and independent confirmation",
+   "reading": true
+  },
+  {
+   "id": "C-08",
+   "name": "Balance matched to the books; any gap charged eightfold",
+   "type": "detect",
+   "owner": "akshapataladhyaksha",
+   "stage": "reviewed",
+   "coso": "Control activities",
+   "catches": [
+    7,
+    8,
+    15,
+    16
+   ],
+   "verses": [
+    "KA 2.7.18",
+    "KA 2.7.19"
+   ],
+   "modern": "Cash count reconciled to the ledger",
+   "reading": true
+  },
+  {
+   "id": "C-09",
+   "name": "Accounts checked by day, five days, fortnight, month, four months, year",
+   "type": "detect",
+   "owner": "akshapataladhyaksha",
+   "stage": "reviewed",
+   "coso": "Monitoring activities",
+   "catches": [
+    1,
+    2,
+    13,
+    14,
+    29,
+    30
+   ],
+   "verses": [
+    "KA 2.7.30"
+   ],
+   "modern": "Period-end cut-off testing",
+   "reading": true
+  },
+  {
+   "id": "C-10",
+   "name": "Income vouched to source, payer, recorder and receiver",
+   "type": "detect",
+   "owner": "akshapataladhyaksha",
+   "stage": "reviewed",
+   "coso": "Control activities",
+   "catches": [
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    31,
+    32
+   ],
+   "verses": [
+    "KA 2.7.31"
+   ],
+   "modern": "Receipts audit",
+   "reading": true
+  },
+  {
+   "id": "C-11",
+   "name": "Expenditure vouched to who ordered, delivered and received",
+   "type": "detect",
+   "owner": "akshapataladhyaksha",
+   "stage": "reviewed",
+   "coso": "Control activities",
+   "catches": [
+    11,
+    12,
+    15,
+    16,
+    17,
+    18,
+    33,
+    34,
+    37
+   ],
+   "verses": [
+    "KA 2.7.32"
+   ],
+   "modern": "Payment voucher audit",
+   "reading": true
+  },
+  {
+   "id": "C-12",
+   "name": "Balance vouched to article, amount, container and guard",
+   "type": "detect",
+   "owner": "akshapataladhyaksha",
+   "stage": "reviewed",
+   "coso": "Control activities",
+   "catches": [
+    21,
+    22,
+    25,
+    26,
+    36,
+    38,
+    39,
+    40
+   ],
+   "verses": [
+    "KA 2.7.33"
+   ],
+   "modern": "Physical stock count",
+   "reading": true
+  },
+  {
+   "id": "C-13",
+   "name": "Departments watched by spies",
+   "type": "detect",
+   "owner": "akshapataladhyaksha",
+   "stage": "reviewed",
+   "coso": "Monitoring activities",
+   "catches": [
+    33,
+    34,
+    35
+   ],
+   "verses": [
+    "KA 2.7.9"
+   ],
+   "modern": "Internal audit observation",
+   "reading": true
+  },
+  {
+   "id": "C-14",
+   "name": "Everyone in the chain questioned alone",
+   "type": "detect",
+   "owner": "raja",
+   "stage": "reviewed",
+   "coso": "Monitoring activities",
+   "catches": [
+    17,
+    18,
+    23,
+    24
+   ],
+   "verses": [
+    "KA 2.8.22",
+    "KA 2.8.23"
+   ],
+   "modern": "Separate interviews in an investigation",
+   "reading": true
+  },
+  {
+   "id": "C-15",
+   "name": "Public proclamation; those wronged compensated",
+   "type": "detect",
+   "owner": "raja",
+   "stage": "reviewed",
+   "coso": "Monitoring activities",
+   "catches": [
+    4,
+    21,
+    25,
+    26,
+    27,
+    28,
+    38,
+    39,
+    40
+   ],
+   "verses": [
+    "KA 2.8.24",
+    "KA 2.8.25"
+   ],
+   "modern": "Customer complaints channel",
+   "reading": true
+  },
+  {
+   "id": "C-16",
+   "name": "Informer rewarded and protected from reprisal",
+   "type": "detect",
+   "owner": "raja",
+   "stage": "reviewed",
+   "coso": "Monitoring activities",
+   "catches": [
+    6,
+    12,
+    20,
+    33,
+    34
+   ],
+   "verses": [
+    "KA 2.8.29"
+   ],
+   "modern": "Whistle-blower programme",
+   "reading": true
+  },
+  {
+   "id": "C-17",
+   "name": "Sureties and dependants bear the loss",
+   "type": "prevent",
+   "owner": "raja",
+   "stage": "collected",
+   "coso": "Control environment",
+   "catches": [],
+   "verses": [
+    "KA 2.7.5"
+   ],
+   "modern": "Fidelity bond and personal liability",
+   "reading": true
+  },
+  {
+   "id": "C-18",
+   "name": "Fines follow the offence; great benefit is honoured",
+   "type": "prevent",
+   "owner": "raja",
+   "stage": "collected",
+   "coso": "Control environment",
+   "catches": [],
+   "verses": [
+    "KA 2.7.15",
+    "KA 2.7.41"
+   ],
+   "modern": "Proportionate discipline and recognition",
+   "reading": true
+  },
+  {
+   "id": "C-19",
+   "name": "Revenue officers matched to the work and answerable",
+   "type": "prevent",
+   "owner": "raja",
+   "stage": "collected",
+   "coso": "Control environment",
+   "catches": [],
+   "verses": [
+    "KA 2.7.4"
+   ],
+   "modern": "Fit-and-proper appointment",
+   "reading": true
+  },
+  {
+   "id": "C-20",
+   "name": "The treasury looked to first, its causes of depletion known",
+   "type": "prevent",
+   "owner": "raja",
+   "stage": "collected",
+   "coso": "Risk assessment",
+   "catches": [],
+   "verses": [
+    "KA 2.8.1",
+    "KA 2.8.2",
+    "KA 2.8.4"
+   ],
+   "modern": "Fraud risk assessment",
+   "reading": true
+  }
+ ],
+ "trail": [
+  {
+   "stage": "collected",
+   "ch": 6,
+   "role": "samahartr",
+   "record": "karaniya",
+   "text": "The Administrator fixes what each source owes and writes it into the revenue estimate.",
+   "verses": [
+    "KA 2.6.1",
+    "KA 2.6.14"
+   ]
+  },
+  {
+   "stage": "stored",
+   "ch": 5,
+   "role": "sannidhatr",
+   "text": "The Director of Stores receives it through experts: coin only if certified genuine, grain only if clean, full and new.",
+   "verses": [
+    "KA 2.5.8",
+    "KA 2.5.10",
+    "KA 2.5.13"
+   ]
+  },
+  {
+   "stage": "recorded",
+   "ch": 7,
+   "role": "akshapataladhyaksha",
+   "record": "nibandhapustaka",
+   "text": "The records office enters it; at the Āṣāḍha full moon officers bring sealed books and sealed balances.",
+   "verses": [
+    "KA 2.7.2",
+    "KA 2.7.16",
+    "KA 2.7.17"
+   ]
+  },
+  {
+   "stage": "reviewed",
+   "ch": 8,
+   "role": "raja",
+   "text": "The accounts are tested against the forty ways of embezzlement; everyone in the chain is questioned alone.",
+   "verses": [
+    "KA 2.8.20",
+    "KA 2.8.22"
+   ],
+   "reading": true
+  }
+ ],
+ "sources": {
+  "sanskrit": {
+   "edition": "R. P. Kangle, The Kauṭilīya Arthaśāstra, Part I (critical edition), University of Bombay; e-text follows the 2nd ed. (1969)",
+   "url": "https://github.com/sarit/SARIT-corpus/blob/master/kautalyarthasastra.xml",
+   "site": "https://sarit.indology.info/kautalyarthasastra.xml",
+   "licence": "CC BY-SA 3.0 (SARIT). Base e-text: Joint Seminar, Kyoto University (Y. Ikari, M. Tokunaga); TEI by R. Mahoney",
+   "checkedAgainst": "Kangle Part I, 1st ed., Bombay 1960 (scan, pages 40-46)",
+   "scan": "https://archive.org/details/asah_artha-shastra-part-1-r.-p.-kangle"
+  },
+  "kangle": {
+   "edition": "R. P. Kangle, The Kauṭilīya Arthaśāstra, Part II (English translation), University of Bombay, 1963",
+   "scan": "https://archive.org/details/OdAH_artha-shastra-part-2-r.-p.-kangle"
+  },
+  "shamasastry": {
+   "edition": "R. Shamasastry, Kautilya's Arthashastra, Bangalore: Government Press, 1915 (public domain)",
+   "url": "https://en.wikisource.org/wiki/Arthashastra/Book_II",
+   "scan": "https://archive.org/details/in.ernet.dli.2015.326578"
+  },
+  "counts": {
+   "5": 22,
+   "6": 28,
+   "7": 41,
+   "8": 32
+  }
+ }
+}
