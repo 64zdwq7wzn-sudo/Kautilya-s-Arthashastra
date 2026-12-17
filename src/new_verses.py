@@ -41,7 +41,7 @@ v('KA 2.9.14', "If he causes loss through ignorance and other causes, he should 
   "Kangle: the loss is repaid 'suitably multiplied' (yathāguṇam: two, three times, by the cause); Shamasastry: the officer simply 'make(s) good the loss'.")
 v('KA 2.9.15', "He who procures double the (normal) revenue, consumes the country-side.",
   "Whoever doubles the revenue eats into the vitality of the country.")
-v('KA 2.9.16', "If he brings in (the whole) for the king, he should be warned in case of a minor offence, in case of a major offence be punished according to the offence.",
+v('KA 2.9.16', "If he brings in (the whole) for the king, he should be warned in case of a minor offence, in case of a major offence should be punished according to the offence.",
   "If he brings in double the amount to the king, he shall, if the offence is small, be warned not to repeat the same; but if the offence be grave he should proportionally be punished.")
 v('KA 2.9.17', "He who makes out as expenditure the revenue (he has raised) consumes the works of men.",
   "Whoever spends the revenue (without bringing in any profit) eats up the labour of workmen.",
@@ -143,7 +143,7 @@ v('KA 2.10.63', "After going through all the sciences in detail and after observ
   None)
 
 # ---------- Chapter XI: Precious articles received into the treasury ----------
-v('KA 2.11.1', "The Superintendent of the Treasury should receive jewels, articles of high value, articles of small value or forest produce, into the treasury, (while) presiding over bureaus of experts in the (various) lines.",
+v('KA 2.11.1', "The Superintendent of the Treasury should receive jewels, articles of high value, articles of small value or forest produce, to be received into the treasury, (while) presiding over bureaus of experts in the (various) lines.",
   "The Superintendent of the treasury shall, in the presence of qualified persons, admit into the treasury whatever he ought to, gems (ratna) and articles of superior or inferior value.")
 v('KA 2.11.3', "The shell, the conch and miscellaneous are the sources (of pearls).",
   None)
@@ -155,7 +155,7 @@ v('KA 2.11.28', "Gems come from Koṭi, from the Mālā and from beyond the sea.
   None)
 v('KA 2.11.33', "Hexagonal, square or round, of a flashing colour, having a suitable form, clear, smooth, heavy, lustrous, with lustre inside and imparting lustre, - these are the excellences of gems.",
   "Gems are hexagonal, quadrangular, or circular possessed of dazzling glow, pure, smooth, heavy, brilliant, transparent (antargataprabha) and illuminating; such are the qualities of gems.")
-v('KA 2.11.34', "With a dull colour and lustre, with grains, with a hole in the bloom, broken, badly bored, (and) covered with scratches, - these are the blemishes.",
+v('KA 2.11.34', "With a dull colour and lustre, with grains, with a hole in the bloom, broken, badly bored, (and) covered with scratches, - these are blemishes.",
   "Faint colour, sandy layer, spots, holes, bad perforation, and scratches are the defects of gems.")
 v('KA 2.11.35', "The vimalaka, the sasyaka, the añjanamūlaka, the pittaka, ... the pulaka, the śuklapulaka, - these are subsidiary types (of gems).",
   "Vimalaka (pure), sasyaka (plant-like), Anjanamúlaka (deep-dark), Pittaka ... Pulaka, Súkrapulaka are varieties of inferior gems.")
