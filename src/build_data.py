@@ -28,7 +28,26 @@ def sa_for(vid):
         k = f'KA {b}.{c}.{i}'
         if k not in sarit: errors.append(f'no Sanskrit for {k}')
         else: parts.append(sarit[k])
-    return clean_sa(' / '.join(parts))
+    s = clean_sa(' / '.join(parts))
+    for old, new in SA_FIX.get(vid, []):
+        if old not in s: errors.append(f'{vid}: correction target {old!r} not found')
+        s = s.replace(old, new)
+    return s
+# Slips in the e-text, corrected against Kangle's printed Part I (1960), pp. 46-58.
+# See docs/SOURCES.md, "Corrections to the e-text".
+SA_FIX = {
+    'KA 2.10.42': [('pareṣu caiva', 'pureṣu caiva'), ('nṛpter', 'nṛpater')],
+    'KA 2.10.62': [('varga.karaṇaṃ ca-avarga', 'varga.karaṇaṃ varge ca-avarga')],
+    'KA 2.11.1': [('phalguṃ', 'phalgu')],
+    'KA 2.11.33': [('saṃsthānavān achaḥ', 'saṃsthānavān acchaḥ')],
+    'KA 2.11.35': [('śśukti', 'śukti')],
+    'KA 2.11.41': [('nirāśri', 'niraśri')],
+    'KA 2.11.60': [('asampluta.dhūmaṃ vimarda', 'asampluta.dhūmaṃ sama.gandhaṃ vimarda')],
+    'KA 2.12.1': [('abhuta.pūrvaṃ', 'abhūta.pūrvaṃ')],
+    'KA 2.12.26': [('aṣṭa.bhāgikam, śatam', 'aṣṭa.bhāgikaṃ śatam')],
+    'KA 2.12.32': [('aniṣṛṣṭa', 'anisṛṣṭa')],
+    'KA 2.12.37': [('ākara.prabhaḥ', 'ākara.prabhavaḥ')],
+}
 for vid, x in NV.V.items():
     ch = int(vid.split('.')[1])
     rec = dict(id=vid, ch=ch, sa=sa_for(vid), kangle=x['kangle'])
@@ -147,6 +166,7 @@ D['chapters'] = CC.CHAPTERS
 D['tools'] = dict(exam=CC.EXAM, decrees=CC.DECREES, excellences=CC.EXCELLENCES, defects=CC.DEFECTS, mineHeads=CC.MINE_HEADS)
 D['sources']['counts'].update({'9': 36, '10': 63, '11': 119, '12': 37})
 D['sources']['kangle']['pages'] = 'Chapters V-XII: pp. 82-126 (1963)'
+D['sources']['sanskrit']['checkedAgainst'] = 'Kangle Part I, 1st ed., Bombay 1960 (scan, pages 40-58)'
 
 # ---------- Citation check ----------
 def walk(o, path=''):
