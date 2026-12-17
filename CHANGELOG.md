@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Licences: MIT for the code (`LICENSE`), CC BY 4.0 for the project's own writing, analysis and artwork (`LICENSE-CONTENT.md`). Third-party material keeps its own terms (`NOTICE.md`).
+- Google Search Console verification file in `site/`; Vercel clean URLs turned off so Google fetches it at its exact address.
+
 ## 2.0.0 (2026-12-17)
 
 This release redesigns the site and extends it from Chapters V–VIII to Chapters V–XII of Book II. The site before the redesign is kept, untouched, in `orig/original.html`.

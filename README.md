@@ -113,6 +113,12 @@ PostHog analytics run only on the production host name, so local copies, preview
 
 Full details, licences and the list of points still to verify are in [docs/SOURCES.md](docs/SOURCES.md) and [NOTICE.md](NOTICE.md). Scans of Kangle's volumes, which are still in copyright, were used for checking only and are not in this repository.
 
+## Licence
+
+- **Code:** MIT ([LICENSE](LICENSE)).
+- **The project's own writing, analysis and artwork:** CC BY 4.0 ([LICENSE-CONTENT.md](LICENSE-CONTENT.md)).
+- **Sanskrit verses** from the SARIT e-text stay under CC BY-SA 3.0; **Kangle's translation** is quoted, not licensed; **Shamasastry 1915** is public domain. See [NOTICE.md](NOTICE.md).
+
 ## Documentation
 
 - [docs/METHOD.md](docs/METHOD.md): how the text is read and shown, and how the simulation works
