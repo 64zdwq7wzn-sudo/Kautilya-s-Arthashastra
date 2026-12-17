@@ -4,7 +4,7 @@
   "installCommand": "",
   "buildCommand": "test -f site/index.html",
   "outputDirectory": "site",
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": false,
   "headers": [
     {
