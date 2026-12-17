@@ -25,6 +25,7 @@ The site has two themes: a dark "archive" and a light "reading room". It works w
 site/            The deployable site (Vercel serves this folder as-is)
   index.html       One self-contained file: fonts, data and scripts inlined (~960 KB)
   favicon.svg, favicon.ico, apple-touch-icon.png, og.png
+  googlecbe791e0a9125b2e.html  Google Search Console ownership check; keep it in place
 build/           Design and code
   style.css        Design tokens for both themes, layout and components
   logo.svg         The seal
@@ -101,7 +102,7 @@ node scripts/axe-audit.js
 
 ## Deployment
 
-Vercel serves `site/` as a static site (`vercel.json`): no install or build step, clean URLs and a few security headers. Each push to `main` deploys to production.
+Vercel serves `site/` as a static site (`vercel.json`): no install or build step and a few security headers. Clean URLs are off so that Google can fetch the Search Console verification file at its exact `.html` address. Each push to `main` deploys to production.
 
 PostHog analytics run only on the production host name, so local copies, previews and tests send nothing. See the privacy note in the site footer.
 
