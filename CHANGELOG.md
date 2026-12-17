@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Licences: MIT for the code (`LICENSE`), CC BY 4.0 for the project's own writing, analysis and artwork (`LICENSE-CONTENT.md`). Third-party material keeps its own terms (`NOTICE.md`).
+- Listen buttons fixed. Many words did not play because Chrome drops a word started straight after another is stopped, the voice list can still be empty when the page opens, and an online Hindi voice can fail. Playback now waits for the voices, tries the device's own voices before online ones, retries a word that does not start, falls back to plain Hindi speech, and keeps the word playing until it ends. The "no voice installed" message now actually appears under the button. New test `build/test/tts.test.js` clicks every term's Listen button under five engine behaviours.
 - Chapters IX–XII checked against Kangle's printed volumes. Sanskrit: every cited verse read against Part I (1960); eleven e-text slips corrected, including two missing words (KA 2.10.62, 2.11.60) and a missing syllable (KA 2.12.37). English: every quote compared with the 1963 scan; three corrected (KA 2.9.16, 2.11.1, 2.11.34). Devanagari of all terms and chapter titles regenerated from the IAST and confirmed. Method page and `docs/SOURCES.md` updated; the specialist list is down to numbering, *parigha*, three edition readings and our own mappings.
 - Google Search Console verification file in `site/`; Vercel clean URLs turned off so Google fetches it at its exact address.
 

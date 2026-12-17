@@ -9,7 +9,8 @@
     "build": "python3 src/build_data.py && python3 build/build.py",
     "test:engine": "node build/test/engine.test.js",
     "test:e2e": "node build/test/e2e.js",
-    "test": "node build/test/engine.test.js && node build/test/e2e.js",
+    "test:tts": "node build/test/tts.test.js",
+    "test": "node build/test/engine.test.js && node build/test/e2e.js && node build/test/tts.test.js",
     "assets": "node scripts/render-assets.js",
     "serve": "python3 -m http.server 8000 --directory site",
     "audit:a11y": "node scripts/axe-audit.js"

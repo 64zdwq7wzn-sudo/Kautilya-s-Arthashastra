@@ -12,6 +12,7 @@ Every number on this page comes from an actual run, not an estimate. The latest 
 | Engine | `node build/test/engine.test.js` | **46 scenarios, 14,505 checks passed** |
 | End to end | `node build/test/e2e.js` | **1,473 checks, 0 failed**, no console errors |
 | End to end, live site | `SITE_URL=https://kautilya-treasury.vercel.app/ node build/test/e2e.js` | **1,473 checks, 0 failed** against the production deployment. The served `index.html` is byte-identical to `site/index.html`. |
+| Listen buttons | `node build/test/tts.test.js` | **124 checks, 0 failed**: all 111 glossary terms and five pop-ups play under each speech-engine behaviour below |
 | Accessibility | `node scripts/axe-audit.js` (axe-core 4.14, default rule set: WCAG 2.0/2.1 A and AA plus best practice), 11 routes × 2 themes × 2 widths | One finding left, a known false positive (see below) |
 | Social card and icons | `node scripts/render-assets.js` | Pixel-identical to the committed images |
 
@@ -52,6 +53,18 @@ The test drives the built `site/index.html` in Chromium and reads the DOM. With 
 11. **Reduced motion.** Record stamps show at once, the coin does not travel, and no stamp animation plays.
 12. **Links and errors.** No in-page link points to an unknown route, and the whole run logs no console errors.
 
+## Listen-button test (`build/test/tts.test.js`)
+
+Headless Chromium has no speech voices, so the test gives the page a stand-in speech engine and clicks every term's Listen button in turn, the way a visitor browses, then checks that the term's Devanagari actually started. It repeats this under five behaviours that real browsers show:
+
+1. **late:** the voice list is empty until a moment after the page opens (Chrome, Android).
+2. **race:** a word started straight after another is stopped is silently dropped (Chrome).
+3. **remote:** the online Google Hindi voice fails, while the device's own Hindi voice works.
+4. **langonly:** no Hindi voice is listed, but speech marked as Hindi plays anyway (some phones).
+5. **none:** nothing can play; the page must say so under the button.
+
+Against the previous build, half the words failed under 1 and 2, every word failed under 3 and 4, and under 5 the explanation never appeared. Now all pass.
+
 ## Accessibility audit (axe-core)
 
 `scripts/axe-audit.js` runs axe-core 4.14 with its default rule set: WCAG 2.0 and 2.1 A and AA, plus best practice. It covers 11 routes in both themes at 1280 and 390 px, with every `<details>` opened. The routes are: the money trail, chapters V and IX–XII, a procedure step, a Fraud Lab method, a glossary term, a verse in the verse index, and the method page.
@@ -66,5 +79,5 @@ Run it with `npm run audit:a11y`. It is not in CI, because the one known false p
 
 - Real screen readers (NVDA, VoiceOver, TalkBack). The structure was checked through the accessibility tree and axe, not by listening.
 - Browsers other than Chromium (Firefox, Safari).
-- The Listen button's voice quality, which depends on the voices installed on the device.
+- The Listen button on real devices: the test checks that playback starts under each engine behaviour, but not the sound itself, which depends on the voices installed on the device.
 - Whether the content is accurate. That rests on the sources and on the verification list in [SOURCES.md](SOURCES.md).
