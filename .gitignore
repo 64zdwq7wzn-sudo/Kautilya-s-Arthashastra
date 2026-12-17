@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+.vercel/
+.DS_Store
+test-results/
+playwright-report/
+# Copyrighted source scans used for checking are never committed
+src/kp/
+*.scan.pdf
